@@ -1,5 +1,3 @@
-# Displays
-
 ![collection-mini.jpg](/collection-mini.jpg)
 
 This a photo of my
