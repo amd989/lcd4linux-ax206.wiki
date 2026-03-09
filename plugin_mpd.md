@@ -281,7 +281,7 @@ plugin_mpd.c: [[:MPD]] not connected, try to reconnect...
 plugin_mpd.c: [[:MPD]] connection ok...
 ```
 
-The message "[:MPD](MPD.md) not connected, try to reconnect..." is normal, as this plugin checks if the client is connected to the MPD server, if not a connection will established.
+The message "[:MPD](MPD) not connected, try to reconnect..." is normal, as this plugin checks if the client is connected to the MPD server, if not a connection will established.
 
 ## Example
 

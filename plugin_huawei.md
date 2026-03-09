@@ -29,16 +29,16 @@ Some of the functions requires that the PIN is entered to the modem. This plugin
 | huawei::model() | returns model |
 | huawei::fwver() | returns firmware version |
 | huawei::operator() | returns gsm/umts operator |
-| huawei::flowreport(**arg3**) | returns uptime (last connection time), tx/rx rates [:bytes:s](bytes_s.md), and tx:rx totals [:bytes](bytes.md) |
+| huawei::flowreport(**arg3**) | returns uptime (last connection time), tx/rx rates [:bytes:s](bytes_s), and tx:rx totals [:bytes](bytes) |
 
 Where the args are:
 
 | arg1 | **%**=percentage (0...100), **dbm**=decibel watt (-113...-51), **rssi**=relative (0...31) |
 | --- | --- |
 | arg2 | **text**=as text (NO CONN,GSM,GPRS,EDGE,WCDMA,HSDPA,HSUPA,HSPA), **number**=as numeric (0...7) |
-| arg3 | **uptime**=in 1 days 10:11:12 format, **uptime_seconds**=in seconds [:s](s.md), **tx_rate**=tx rate [:bytes:s](bytes_s.md), **rx_rate**=rx rate [:bytes:s](bytes_s.md), **total_tx**=total tx [:bytes](bytes.md), **total_rx**=total rx [:bytes](bytes.md) |
+| arg3 | **uptime**=in 1 days 10:11:12 format, **uptime_seconds**=in seconds [:s](s), **tx_rate**=tx rate [:bytes:s](bytes_s), **rx_rate**=rx rate [:bytes:s](bytes_s), **total_tx**=total tx [:bytes](bytes), **total_rx**=total rx [:bytes](bytes) |
 
-Flowreport values start to updating only when the data start to flow through the modem. The modem is updating it's uptime value at 2 seconds interval. For tx/rx rate values you may want to use [netdev-plugin](plugin_netdev.md), which can update it's values more frequently than every two seconds.
+Flowreport values start to updating only when the data start to flow through the modem. The modem is updating it's uptime value at 2 seconds interval. For tx/rx rate values you may want to use [netdev-plugin](plugin_netdev), which can update it's values more frequently than every two seconds.
 
 The update interval is limited to 100 ms, so asking more frequent updating via Widget update parameter is not possible.
 

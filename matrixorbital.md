@@ -96,7 +96,7 @@ The driver provides the following functions (depends on the display model):
 | LCD::GPO(n, v) | set GPO n(1..6) to value v (0..255) **see note below! ** |
 | LCD::GPI(n) | return value of RPM input number n (1..6) |
 
-**Note**: Some MatrixOrbital Displays are able to control the speed of one or more fans, and read the speed back. This has been implemented using the [GPIO driver](widget_gpo.md). As these displays have *normal* GPO's, too, and the number of fans differs from model to model, the normal GPO's are turned on with a value of **255** (and not 1, as you'd probably expect), and there's sort of a *hysteresis* in turning it off again....
+**Note**: Some MatrixOrbital Displays are able to control the speed of one or more fans, and read the speed back. This has been implemented using the [GPIO driver](widget_gpo). As these displays have *normal* GPO's, too, and the number of fans differs from model to model, the normal GPO's are turned on with a value of **255** (and not 1, as you'd probably expect), and there's sort of a *hysteresis* in turning it off again....
 
 Example for a LK-202: (three fan outputs, three *normal* GPO's)
 

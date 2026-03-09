@@ -64,12 +64,12 @@ Man kann bis zu vier HD44780-Displays an einen 8-Draht-Bus anschliessen, mit meh
 
 **Evaluator**
 
-LCD4Linux benutzt ein [Ausdrucks-Evaluierungs-Subsystem](Evaluator.md), welches mathematische und Zeichenketten-Ausdrücke verarbeiten kann. Nahezu alles in LCD4Linux passiert den Evaluator, deshalb können Ausdrücke fast überall verwendet werden, um Informationen mit maximaler Flexibilität für die Anzeige zu sammeln und vorzubereiten!
+LCD4Linux benutzt ein [Ausdrucks-Evaluierungs-Subsystem](Evaluator), welches mathematische und Zeichenketten-Ausdrücke verarbeiten kann. Nahezu alles in LCD4Linux passiert den Evaluator, deshalb können Ausdrücke fast überall verwendet werden, um Informationen mit maximaler Flexibilität für die Anzeige zu sammeln und vorzubereiten!
 
 ---
 
 **Plugins**
 
-Der Evaluator kann ganz einfach durch [Plugins](Plugins.md) erweitert werden, welche zusätzliche Funktionen zur Verwendung in Ausdrücken zur Verfügung stellen. Alle coolen Features, die von modernen Displays geboten werden (Temperatur auslesen, Lüfterdrehzahl-Anzeige, Lüfterkontrolle, ...) werden als Plugins implementiert und LCD4Linux bietet daher Zugriff auf diesen ganzen Geek-Kram!
+Der Evaluator kann ganz einfach durch [Plugins](Plugins) erweitert werden, welche zusätzliche Funktionen zur Verwendung in Ausdrücken zur Verfügung stellen. Alle coolen Features, die von modernen Displays geboten werden (Temperatur auslesen, Lüfterdrehzahl-Anzeige, Lüfterkontrolle, ...) werden als Plugins implementiert und LCD4Linux bietet daher Zugriff auf diesen ganzen Geek-Kram!
 
 ---

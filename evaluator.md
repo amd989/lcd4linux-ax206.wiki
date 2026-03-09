@@ -57,7 +57,7 @@ The Evaluator can be easily tested using LCD4Linux's *interactive mode*: Just ru
 
 ## Functions
 
-The Evaluator does not have any built-in functions, but such functions are added by *plugins*. A plugin can be an explicit one, but display drivers can add functions, too (all specific display features are implemented as *plugins*, e.g. contrast, backlight, GPO's, temperature sensors, fan speed reading and setting, and so on). This is described in detail in the corresponding [display driver documentation](Displays.md).
+The Evaluator does not have any built-in functions, but such functions are added by *plugins*. A plugin can be an explicit one, but display drivers can add functions, too (all specific display features are implemented as *plugins*, e.g. contrast, backlight, GPO's, temperature sensors, fan speed reading and setting, and so on). This is described in detail in the corresponding [display driver documentation](Displays).
 
 Functions can have a fixed or variable number of parameters; this depends on the implementation, and is described in detail in the corresponding documentation.
 

@@ -34,14 +34,14 @@ Display <name> {
 | **Format** | either 'PPM' or 'PNG' |
 | **Size** | size of the virtual display in **pixels**, specified as <width>x<height> |
 | **Font** | font size, specified as <width>x<height> (only '5x8' and '6x8' supported at the moment) |
-| **Pixel** | <pixelsize>+<pixelgap>, e.g. '5+1' (see [X11](X11.md) for detailed explanation) |
-| **Gap** | <row gap>x<column gap>, e.g. '3x3'(see [X11](X11.md) for detailed explanation) |
+| **Pixel** | <pixelsize>+<pixelgap>, e.g. '5+1' (see [X11](X11) for detailed explanation) |
+| **Gap** | <row gap>x<column gap>, e.g. '3x3'(see [X11](X11) for detailed explanation) |
 | **Border** | border width in pixels |
-| **Foreground** | color of active pixels (RRGGBBAA or RRGGBB), default is opaque black '000000ff' (see [:colors](colors.md) for details) |
-| **Background** | color of inactive pixels (RRGGBBAA or RRGGBB), default is transparent 'ffffff00' (see [:colors](colors.md) for details) |
-| **Basecolor** | color of virtual backlight (RRGGBB), default is white 'ffffff' (see [:colors](colors.md) for details) |
+| **Foreground** | color of active pixels (RRGGBBAA or RRGGBB), default is opaque black '000000ff' (see [:colors](colors) for details) |
+| **Background** | color of inactive pixels (RRGGBBAA or RRGGBB), default is transparent 'ffffff00' (see [:colors](colors) for details) |
+| **Basecolor** | color of virtual backlight (RRGGBB), default is white 'ffffff' (see [:colors](colors) for details) |
 
-This may look weird, but it is weird. It's explained in detail on the [X11](X11.md) driver page.
+This may look weird, but it is weird. It's explained in detail on the [X11](X11) driver page.
 
 ---
 

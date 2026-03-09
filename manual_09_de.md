@@ -40,7 +40,7 @@ Wenn es im Hintergrund gestartet wird (Standardverhalten), benutzt lcd4linux den
 
 ## UNTERSTÜTZTE DISPLAYS
 
-Informationen zu unterstützten Displays und deren Konfiguration sind auf der [Displays-Seite](Displays.md) zu finden.
+Informationen zu unterstützten Displays und deren Konfiguration sind auf der [Displays-Seite](Displays) zu finden.
 
 ---
 
@@ -93,7 +93,7 @@ ab Version 0.9.11 sind diese Einstellungen obsolet und wurden durch die folgende
  **overload:** Systemlast -Schwellwert (Load Average) und Balken-Skalierung.\<br>
  Das Zeichen %L (unten zu sehen) zeigt ein '!' statt eines Leerzeichens, wenn die aktuelle Systemlast diesen Wert überschreitet.\<br>
  Last-Balken werden durch diesen Wert skaliert (load=overload ergibt 100%)\<br>
- **battwarning:** [nicht dokumentiert](noch.md) (Standard: 10)\<br>
+ **battwarning:** [nicht dokumentiert](noch) (Standard: 10)\<br>
  **!SetiDir:** Verzeichnis, in dem Seti@home seine Datenfiles speichert\<br>
  **Wifi.interface:** Interface für Datensammlung (Standard: "wlan0")\<br>
 
@@ -105,7 +105,7 @@ ab Version 0.9.11 sind diese Einstellungen obsolet und wurden durch die folgende
  **sensor1_max:** Temperatur bei der der Balken endet\<br>
  **sensor1_factor:** , **sensor1_offset:** Formel zur Berechnung der tatsächlichen Temperatur: *display_value=raw_value*factor+offset*\<br>
  Die Werte können in der Datei sensors.conf nachgeschlagen werden! \<br>
- **sensor[:2..9](2..9.md)_min, _max, _factor, _offset:** Einträge für den 2. bis 9. Temperatur-Sensor\<br>
+ **sensor[:2..9](2..9)_min, _max, _factor, _offset:** Einträge für den 2. bis 9. Temperatur-Sensor\<br>
 
 **Plugins:**
 
@@ -119,9 +119,9 @@ ab Version 0.9.11 sind diese Einstellungen obsolet und wurden durch die folgende
 **Mail/News:**
 
  **Mailbox1:** Die Zeichenkette kann eine einfache mbox-Datei oder ein pop3/imap4/nntp Server-String in folgendem Format sein:\<br>
- *pop3:[:user[:pass](user[_pass.md)@]machine[::port](port.md)*\<br>
- *imap4:[:user[:pass](user[_pass.md)@]machine[::port](port.md)[::dir](dir.md)*\<br>
- *nntp:[:user[:pass](user[_pass.md)@]machine[::port](port.md)[::dir](dir.md)*\<br>
+ *pop3:[:user[:pass](user[_pass)@]machine[::port](port)*\<br>
+ *imap4:[:user[:pass](user[_pass)@]machine[::port](port)[::dir](dir)*\<br>
+ *nntp:[:user[:pass](user[_pass)@]machine[::port](port)[::dir](dir)*\<br>
  Port hat standardmäßig den Wert 110 bzw. 143.\<br>
  Wird kein Verzeichnis (/dir) angegeben, wird INBOX verwendet.\<br>
  Wird ein Verzeichnis für nntp angegeben, muss es einen gültigen Namen mit '.' als Element-Trennzeichen besitzen.\<br>
@@ -137,12 +137,12 @@ ab Version 0.9.11 sind diese Einstellungen obsolet und wurden durch die folgende
  **Display:** der Name des Display-Treibers\<br>
 
 Jeder Treiber hat seine eigenen Konfigurations-Optionen (z.B. 'Port', 'Speed', ...)\<br>
-Auf der [Displays-Seite](Displays.md) können Informationen zu unterstützten Displays und deren Konfiguration nachgeschlagen werden.
+Auf der [Displays-Seite](Displays) können Informationen zu unterstützten Displays und deren Konfiguration nachgeschlagen werden.
 
 **Display Optionen:**
 
  **row1:** in Zeile 1 anzuzeigender Text\<br>
- **row[:2..max](2..max.md):** in weiteren Zeilen anzuzeigender Text\<br>
+ **row[:2..max](2..max):** in weiteren Zeilen anzuzeigender Text\<br>
 
 Der anzuzeigende Text kann bestimmte Anweisungen enthalten, welche durch entsprechende Werte ersetzt werden bzw. Balken oder Icons erzeugen:
 
@@ -152,7 +152,7 @@ Der anzuzeigende Text kann bestimmte Anweisungen enthalten, welche durch entspre
  **%$** schreibt das Zeichen '$'\<br>
  **%&** schreibt das Zeichen '&'\<br>
 
- **$<direction><length><token>[:+<token>](+<token>.md)** erzeugt einen Balken mit der angegebenen Richtung und Länge (in Zeichen) und dem Wert von token.\<br>
+ **$<direction><length><token>[:+<token>](+<token>)** erzeugt einen Balken mit der angegebenen Richtung und Länge (in Zeichen) und dem Wert von token.\<br>
  Wenn der Treiber Doppelbalken unterstützt, kann man den zweiten Wert mit '+token' angeben.\<br>
 direction kann 'l' (links), 'r' (rechts), 'u' (auf) oder 'd' (ab) sein.\<br>
  Wird die Richtung in Großbuchstaben angegeben, wird ein logarithmischer Balken erzeugt.\<br>
@@ -230,7 +230,7 @@ Icon3.Bitmap8 .....|.....|.....|.....|.....|.....|.....|.....
  **GPO1:** für GPO 1 zu verwendendes Token\<br>
  Das Token sollte einen numerischen Wert zurückgeben.\<br>
  Wenn dieser Wert größer als Null ist, wird die Ausgabe eingeschaltet, sonst ausgeschaltet.\<br>
- **GPO[:2..max](2..max.md):** für andere GPOs zu verwendendes Token\<br>
+ **GPO[:2..max](2..max):** für andere GPOs zu verwendendes Token\<br>
 
 **Token:**
 
@@ -285,6 +285,6 @@ Icon3.Bitmap8 .....|.....|.....|.....|.....|.....|.....|.....
  **u*** Nachrichten in Postfach 1-9, ungelesene Nachrichten\<br>
  **x*** Ausgabe von Kommando 1-9\<br>
 
-Für Beispiele zu allen Optionen und deren Verwendung bitte die Datei [lcd4linux.conf.sample](Sample_09.md) heranziehen.
+Für Beispiele zu allen Optionen und deren Verwendung bitte die Datei [lcd4linux.conf.sample](Sample_09) heranziehen.
 
 ---

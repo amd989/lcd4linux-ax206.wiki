@@ -4,7 +4,7 @@
 
 ## fully configurable!
 
-LCD4Linux does not use predefined screens, you can individually design the [layout](Layout.md) instead. The use of [widgets](Layout.md) gives you full control of the layout, and therefore lcd4linux is completely independent from the display size.
+LCD4Linux does not use predefined screens, you can individually design the [layout](Layout) instead. The use of [widgets](Layout) gives you full control of the layout, and therefore lcd4linux is completely independent from the display size.
 
 ![](images/screen-ani.gif)
 ![](images/screen2.png)
@@ -89,12 +89,12 @@ Or, for other displays, you can launch separate processes of lcd4linux and speci
 
 ## Evaluator
 
-LCD4Linux uses an [expression evaluation subsystem](Evaluator.md) which can handle mathematical and string expressions. Nearly everything inside LCD4Linux passes the evaluator, so you can use expressions everywhere, to collect and prepare the info you want to display with maximum flexibility!
+LCD4Linux uses an [expression evaluation subsystem](Evaluator) which can handle mathematical and string expressions. Nearly everything inside LCD4Linux passes the evaluator, so you can use expressions everywhere, to collect and prepare the info you want to display with maximum flexibility!
 
 ---
 
 ## Plugins
 
-The [Evaluator](Evaluator.md) can be easily extended with [Plugins](Plugins.md), which provide additional functions to be used in expressions. All the cool features modern displays provide (temperature reading, fan speed reporting, fan control, keypad buttons, etc.) are implemented as plugins, so with LCD4Linux you have access to all this geek stuff!
+The [Evaluator](Evaluator) can be easily extended with [Plugins](Plugins), which provide additional functions to be used in expressions. All the cool features modern displays provide (temperature reading, fan speed reporting, fan control, keypad buttons, etc.) are implemented as plugins, so with LCD4Linux you have access to all this geek stuff!
 
 ---

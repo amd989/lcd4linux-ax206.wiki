@@ -8,30 +8,30 @@ LCD4Linux is a small program that grabs information from the kernel and some sub
 # Menu
 
 - **[News](news)** from the LCD4Linux developers
-- **[Features](features.md)** of LCD4Linux : [deutsche Übersetzung](features_de.md)
-- **[Wish list](wishlist.md)** for upcoming development of LCD4Linux
-- **Developers corner:** [how to write a new driver](driver_howto.md) and [how to write a new plugin](plugin_howto.md)
+- **[Features](features)** of LCD4Linux : [deutsche Übersetzung](features_de)
+- **[Wish list](wishlist)** for upcoming development of LCD4Linux
+- **Developers corner:** [how to write a new driver](driver_howto) and [how to write a new plugin](plugin_howto)
 
 - **Documentation** for the current release (0.10.0)
-  - **[Manual](manual.md)** ([deutsche Übersetzung](manual_de.md))
-  - **[Howto](howto.md)** ([deutsche Übersetzung](howto_de.md))
-  - **[FAQ](faq.md)**: Frequently asked questions
-  - **[Configuration](lcd4linux_conf.md)** lcd4linux.conf
-  - **[Evaluator](evaluator.md)**: the *brains* of LCD4Linux
-  - **[Widgets and Layout](layout.md)**: what to display, where and how...
-  - **[Displays](displays.md)** supported by LCD4Linux
-  - **[Plugins](plugins.md)**: Extensions to the Evaluator
-  - **[lcd4linux.conf.sample](sample_10.md)** for lcd4linux-0.10
+  - **[Manual](manual)** ([deutsche Übersetzung](manual_de))
+  - **[Howto](howto)** ([deutsche Übersetzung](howto_de))
+  - **[FAQ](faq)**: Frequently asked questions
+  - **[Configuration](lcd4linux_conf)** lcd4linux.conf
+  - **[Evaluator](evaluator)**: the *brains* of LCD4Linux
+  - **[Widgets and Layout](layout)**: what to display, where and how...
+  - **[Displays](displays)** supported by LCD4Linux
+  - **[Plugins](plugins)**: Extensions to the Evaluator
+  - **[lcd4linux.conf.sample](sample_10)** for lcd4linux-0.10
   - **[Presentation](images/linuxtage-ger.pdf)** on the ['Grazer LinuxTage 04'](http://www.linuxtage.at/) (german, pdf) / [Präsentation](images/linuxtage-ger.pdf) auf den ['Grazer LinuxTage 04'](http://www.linuxtage.at/) (deutsch, pdf)
 
-- **[OLD Documentation](documentation_09.md)** for LCD4Linux-0.9.*
+- **[OLD Documentation](documentation_09)** for LCD4Linux-0.9.*
 
-- **[Download Packages & Source Code](download.md)** LCD4Linux
+- **[Download Packages & Source Code](download)** LCD4Linux
 - **[Unofficial GitHub Mirror of the Repository](https://github.com/jmccrohan/lcd4linux)**
-- **[Mailing lists](mailingList.md)**: where to get help
-- **[Credits](credits.md)**: development team, donations, contributors
-- **[Logos](logos.md)**: if you want to mention LCD4Linux on your web page
-- **[Cool Stuff](coolstuff.md)**: sexy pictures of LCD4Linux in operation
-- **[Links](links.md)** to LCD related sites
+- **[Mailing lists](mailingList)**: where to get help
+- **[Credits](credits)**: development team, donations, contributors
+- **[Logos](logos)**: if you want to mention LCD4Linux on your web page
+- **[Cool Stuff](coolstuff)**: sexy pictures of LCD4Linux in operation
+- **[Links](links)** to LCD related sites
 
 ---

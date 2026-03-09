@@ -161,7 +161,7 @@ def convert_dokuwiki_to_markdown(text: str, page_name: str = "") -> str:
         internal = target.replace(':', '/').lstrip('/')
         # Simple slug reference
         slug = internal.replace('/', '_')
-        return f'[{label}]({slug}.md)'
+        return f'[{label}]({slug})'
 
     text = re.sub(r'\[\[(.+?)\]\]', convert_link, text)
 

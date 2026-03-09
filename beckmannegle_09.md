@@ -60,6 +60,6 @@ The driver needs/supports the following entries in lcd4linux.conf:
 
 **Display**: "BLC100x")\<br>
 **Port**: serial device the device is attached to (e.g."/dev/ttyS2")\<br>
-**Type**: [:columns](columns.md)x[:rows](rows.md), e.g."40x4")\<br>
+**Type**: [:columns](columns)x[:rows](rows), e.g."40x4")\<br>
 
 ---

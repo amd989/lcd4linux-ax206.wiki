@@ -2,7 +2,7 @@
 
 Writing a new driver for lcd4linux is quite easy, if you follow these steps:
 
-- **Get the SVN (Subversion) version**: This is very important, because it makes it much easier for us to commit your changes into the official code. If you need help with SVN, look at the SVN section at the [Download](Download.md) page.
+- **Get the SVN (Subversion) version**: This is very important, because it makes it much easier for us to commit your changes into the official code. If you need help with SVN, look at the SVN section at the [Download](Download) page.
 - There's no need to keep two seperate directories (one with the original, one with your modifications): SVN does this job for you.
 - **Always** do a *svn up* before editing, to ensure you're working on current code.
 - use **drv_Sample.c** as a template but **do not** simply copy it, but let subversion do the job:
@@ -58,7 +58,7 @@ if test "$SAMPLE" = "yes"; then
 fi
 ```
 
- If your display uses text mode only, remove the *GRAPHIC="yes"* line. If it's a graphic one, remove *TEXT="yes"*. If you don't have GPO's, remove the *GPO="yes"*. Same goes for serial or parallel port. Do not use I2C unless you've been talking to us and you know what you're doing. If your display uses USB, it's either a serial one (using /dev/usb/tts/0 or /dev/tts/USB0 or something), so use the serial subsystem. If it's a *real* USB display, you want to use libusb, which makes things a bit more complex. Please [drop us an email](mailto_lcd4linux-devel@lists.sourceforge.net.md) in this case...
+ If your display uses text mode only, remove the *GRAPHIC="yes"* line. If it's a graphic one, remove *TEXT="yes"*. If you don't have GPO's, remove the *GPO="yes"*. Same goes for serial or parallel port. Do not use I2C unless you've been talking to us and you know what you're doing. If your display uses USB, it's either a serial one (using /dev/usb/tts/0 or /dev/tts/USB0 or something), so use the serial subsystem. If it's a *real* USB display, you want to use libusb, which makes things a bit more complex. Please [drop us an email](mailto_lcd4linux-devel@lists.sourceforge.net) in this case...
 
 - run *./bootstrap*, *./configure* and *make*
 - test if everything compiles and links fine. Now you should have set up the framework for your new display driver!

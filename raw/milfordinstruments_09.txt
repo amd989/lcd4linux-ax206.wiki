@@ -1,0 +1,15 @@
+====== Milford Intruments ======
+
+This driver supports the serial made by [[http://www.milinst.com|Milford Intruments]].
+
+===== Configuration: =====
+
+The driver needs/supports the following entries in lcd4linux.conf:
+
+**Display**: "MI420" \\\
+
+**Port**: serial device the device is attached to (e.g."/dev/ttyS2") \\\
+
+
+----
+

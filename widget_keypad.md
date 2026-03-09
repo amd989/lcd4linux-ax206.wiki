@@ -1,8 +1,8 @@
 # Keypad Widget / Keypad Driver
 
-The keypad widget and keypad driver allows use of common buttons like up, down, left, right, ok/confirm and cancel.  Added to CVS/SVN in Feb. 2006, the keypad code is still undergoing some development, and is only available on a couple of displays: [Crystalfontz](Crystalfontz.md) 635, [LCD2USB](LCD2USB.md) and [LW_ABP](LW_ABP.md). LCD4Linux-0.10.1-RC1 also supports [:CwLinux](CwLinux.md).
+The keypad widget and keypad driver allows use of common buttons like up, down, left, right, ok/confirm and cancel.  Added to CVS/SVN in Feb. 2006, the keypad code is still undergoing some development, and is only available on a couple of displays: [Crystalfontz](Crystalfontz) 635, [LCD2USB](LCD2USB) and [LW_ABP](LW_ABP). LCD4Linux-0.10.1-RC1 also supports [:CwLinux](CwLinux).
 
-It's currently the only widget which doesn't make use of the *update* parameter.  Instead of using preset time intervals, updates are performed when the button is actually pressed or released.  At that time the expression is re-evaluated.  This allows you to [execute some program](plugin_exec.md) (perhaps reboot?) or simply change the value of a variable which is used by another widget.
+It's currently the only widget which doesn't make use of the *update* parameter.  Instead of using preset time intervals, updates are performed when the button is actually pressed or released.  At that time the expression is re-evaluated.  This allows you to [execute some program](plugin_exec) (perhaps reboot?) or simply change the value of a variable which is used by another widget.
 
 The mapping between keypad widgets and output lines is done in the *Layout* section: Just as you would place other widgets with *Row*.Col** lines, you can map a keypad widget using a 'Keypad#' line.  Note that the '#' used is of little consequence, just make it unique from the other keys used in that same layout.
 

@@ -145,7 +145,7 @@ Die *Layout*-Zeile legt das Standard-Layout fest. \<br>
 
 Im obigen Beispiel wird in der ersten Zeile die CPU des Systems angezeigt.
 
-Alle Konfigurationsoptionen sind im [LCD4Linux-Manual](Manual_de.md) genau dokumentiert. Des weiteren sind in der Datei lcd4linux.conf.sample schon einige Beispielkonfigurationen (auskommentiert) enthalten.
+Alle Konfigurationsoptionen sind im [LCD4Linux-Manual](Manual_de) genau dokumentiert. Des weiteren sind in der Datei lcd4linux.conf.sample schon einige Beispielkonfigurationen (auskommentiert) enthalten.
 
 ---
 

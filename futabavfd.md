@@ -11,7 +11,7 @@ Last code version has not been checked in yet.<br>
 
 ![](images/FutabaVFD_Menu_Serial.png)
 \<br>
-Futaba M402SD06GL 40x2 VFD, [Plugin Menu](plugin_menu.md), [ctrl_serial](plugin_control_ctrl_serial.md) (2 LED, 4 Buttons)
+Futaba M402SD06GL 40x2 VFD, [Plugin Menu](plugin_menu), [ctrl_serial](plugin_control_ctrl_serial) (2 LED, 4 Buttons)
 \<br>\<br>
 # 1. Description
 
@@ -75,7 +75,7 @@ Display VFD {
 | --- | --- |
 | **Port** | Path to the parallel port. |
 | **Size** | Size of the VFD. 40x2 ==> 40 columns, 2 rows |
-| **brightness*** | Brigness of the VFD. [default: 0 (darkest)](0..3,.md) |
+| **brightness*** | Brigness of the VFD. [default: 0 (darkest)](0..3,) |
 | **poweron*** | Expression that will be evaluated everytime`**` the display is switched on. |
 | **poweroff*** | Expression that will be evaluated everytime`**` the display is switched off. |
 | * *optional*, `**` *very short switch states may stay undetected* |
@@ -84,5 +84,5 @@ Display VFD {
 
 | **Function** | **args** | **Description** |
 | --- | --- | --- |
-| **LCD::brightness(** *[:val](val.md)* **)** | 0-1 | Gets or sets brightness 0-3. |
+| **LCD::brightness(** *[:val](val)* **)** | 0-1 | Gets or sets brightness 0-3. |
 | **LCD::power()** | 0 | Returns 1 if last detected state is ON, else 0. |

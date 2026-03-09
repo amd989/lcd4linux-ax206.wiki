@@ -17,6 +17,6 @@ The driver needs/supports the following entries in lcd4linux.conf:
 
 **Display**: "USBLCD" \<br>
 **Port**: usually "/dev/usb/usblcd" \<br>
-**Size**: [:columns](columns.md)x[:rows](rows.md) of the display (e.g. "20x4") \<br>
+**Size**: [:columns](columns)x[:rows](rows) of the display (e.g. "20x4") \<br>
 
 ---

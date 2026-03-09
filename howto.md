@@ -140,7 +140,7 @@ The *Layout* row specifies the standard layout. \<br>
 
 In the above example there is shown the systems's CPU in the first row of the display.
 
-All configuration options are documented in detail in the [LCD4Linux-Manual](Manual.md). Furthermore the file lcd4linux.conf.sample contains some (commented out) sample configurations.
+All configuration options are documented in detail in the [LCD4Linux-Manual](Manual). Furthermore the file lcd4linux.conf.sample contains some (commented out) sample configurations.
 
 ---
 

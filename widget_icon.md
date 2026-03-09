@@ -1,6 +1,6 @@
 # Icon Widget
 
-The icon widget is used to display user-defined characters (we call them icons). You can only use icons if your display supports user-defined characters (most displays do so) and **you have reserved some characters for icons**, or your display is a graphical one (e.g. T6963). For details see the documentation for your [display driver](Displays.md).
+The icon widget is used to display user-defined characters (we call them icons). You can only use icons if your display supports user-defined characters (most displays do so) and **you have reserved some characters for icons**, or your display is a graphical one (e.g. T6963). For details see the documentation for your [display driver](Displays).
 
 If, for any reason, the icon cannot be displayed, an asterisk ('*') will be used instead.
 
@@ -30,8 +30,8 @@ Widget <name> {
 | --- | --- |
 | **visible** | expression controlling the visibility (for blinking effects) |
 | **frame** | expression controlling which frame to display out of an icon map (useful where 2 or more animated icons need to be synchronised) |
-| **foreground** | color of active pixels (RRGGBBAA or RRGGBB), default is opaque black '000000ff' (see [:colors](colors.md) for details) |
-| **background** | color of inactive pixels (RRGGBBAA or RRGGBB), default is transparent 'ffffff00' (see [:colors](colors.md) for details) |
+| **foreground** | color of active pixels (RRGGBBAA or RRGGBB), default is opaque black '000000ff' (see [:colors](colors) for details) |
+| **background** | color of inactive pixels (RRGGBBAA or RRGGBB), default is transparent 'ffffff00' (see [:colors](colors) for details) |
 | **bitmap.row*** | string that defines the bitmap |
 
 ---

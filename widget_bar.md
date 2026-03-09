@@ -4,7 +4,7 @@ The bar widget is used to display all kinds of bars.
 
 LCD4Linux tries to do a quite good job with bar handling. It supports vertical, horizontal and split bars (two independent bars in one line), all bar types can be used simultanously.
 
-At the moment one style is implemented for east and west bars: hollow. It's a frame around the bar, looks very cool ;) (See [CoolStuff](CoolStuff#LCD4Linuxontwodisplayswithdifferentsize.md) for a sample)
+At the moment one style is implemented for east and west bars: hollow. It's a frame around the bar, looks very cool ;) (See [CoolStuff](CoolStuff#LCD4Linuxontwodisplayswithdifferentsize) for a sample)
 
 Handling bars is really a tricky job: Most displays only have a limited number of user-defined characters (normally 8 of'em), which is far too less for an exact display of all these bars. If you use icons too, the number of available characters is reduced again. So LCD4Linux does some sort of *error diffusion* by replacing characters with similar ones. Here you have to take another point into account: If you redefine a character which is currently displayed, you will get a lot of ugly flicker on the display. So any currently displayed char will not be redefined, even if it's not used after the next update. Only if the error diffusion fails, such chars will be redefined in a second pass. The result looks quite good!
 
@@ -41,8 +41,8 @@ Widget <name> {
 | **max** | scale: value where the bar ends |
 | **direction** | 'E' (east: from left to right, default), 'W' (west: right to left), 'N' (north: bottom-up) or 'S' (south, top-down) |
 | **style** | 'H' (hollow: with a frame) default: none |
-| **foreground** | color of active pixels (RRGGBBAA or RRGGBB), default is opaque black '000000ff' (see [:colors](colors.md) for details) |
-| **background** | color of inactive pixels (RRGGBBAA or RRGGBB), default is transparent 'ffffff00' (see [:colors](colors.md) for details) |
+| **foreground** | color of active pixels (RRGGBBAA or RRGGBB), default is opaque black '000000ff' (see [:colors](colors) for details) |
+| **background** | color of inactive pixels (RRGGBBAA or RRGGBB), default is transparent 'ffffff00' (see [:colors](colors) for details) |
 | **update** | update interval (msec) default: 1000 msec (1 sec) |
 | **barcolor0** | color of upper (or only) bar, default is foreground color |
 | **barcolor1** | color of lower bar, default is foreground color |

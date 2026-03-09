@@ -1,0 +1,40 @@
+===== Display Section =====
+
+<code>
+Display <name> {
+    Driver       'SamsungSPF'
+    Model        '<string>'
+    Font         '<string>'
+    Update       '<int>'
+}
+</code>
+
+
+----
+
+===== Parameters =====
+
+|Driver|'SamsungSPF'|
+|Port|one in [[:spf-75h,|spf-85h, spf-107h]]|
+|Font|Normally: '6x8'; With scaletext patch are bigger fonts available.|
+|Update|Display update interval im ms|
+
+----
+
+===== Examples =====
+
+<code>
+Display SamsungSPF {
+    Driver     'SamsungSPF'
+    Model      'spf-75h'
+    Font       '12x16'
+    Update     500
+}
+</code>
+
+
+----
+
+===== Requierments =====
+
+To build this driver you need libusb and libjpeg.

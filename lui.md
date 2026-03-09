@@ -7,7 +7,7 @@ The displays are fully graphical with a resolution of 320x240 pixels. The driver
 
 ![](images/LUI1mini.jpg)
 
-Have a look at the [Cool Stuff](CoolStuff.md) page for a larger picture!
+Have a look at the [Cool Stuff](CoolStuff) page for a larger picture!
 
 The driver needs a special library called "libLUIse" which can be downloaded from [Wallbraun Electronics](http://www.wallbraun-electronics.de). *configure* tries to detect if the library is available, and otherwise disables the driver.
 
@@ -42,9 +42,9 @@ Display <name> {
 | **DeviceNum** | currently alwys 0, maybe someday more than one display will be supported |
 | **Backlight** | initial backlight state, 0(off) or 1(on) |
 | **Contrast** | initial contrast value, 0..255 |
-| **Foreground** | color of active pixels (RRGGBBAA or RRGGBB), default is opaque black '000000ff' (see [:colors](colors.md) for details) |
-| **Background** | color of inactive pixels (RRGGBBAA or RRGGBB), default is transparent 'ffffff00' (see [:colors](colors.md) for details) |
-| **Basecolor** | color of virtual backlight (RRGGBB), default is white 'ffffff' (see [:colors](colors.md) for details) |
+| **Foreground** | color of active pixels (RRGGBBAA or RRGGBB), default is opaque black '000000ff' (see [:colors](colors) for details) |
+| **Background** | color of inactive pixels (RRGGBBAA or RRGGBB), default is transparent 'ffffff00' (see [:colors](colors) for details) |
+| **Basecolor** | color of virtual backlight (RRGGBB), default is white 'ffffff' (see [:colors](colors) for details) |
 | **Backpicture** | full patth to a BMP file loaded as background image |
 | **Mode** | four numbers controlling the display mode: |
 | gfxmode | 0=or 1=and 2=xor |

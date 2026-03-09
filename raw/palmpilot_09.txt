@@ -1,0 +1,26 @@
+{{:PalmPilot:Palm-Logo.png}}
+
+LCD4Linux can control a PalmPilot handheld running [[http://palmorb.sourceforge.net|PalmOrb]], a little progam that emulates a MatrixOrbital LK204-25 Display.
+
+{{:PalmPilot:PalmOrb.png}}
+
+Instead of a real Palm, you can even use [[http://sourceforge.net/projects/pose|POSE]], the Palm OS Emulator (that's where I got the picture from).
+
+Note that there are two ways to drive your Palm:
+
+  - The MatrixOrbital "LK204-25" driver and [[http://palmorb.sourceforge.net|PalmOrb]]
+ 2. The experimental "PalmPilot" Driver: not yet supported!
+
+===== Configuration: =====
+
+The driver needs/supports the following entries in lcd4linux.conf:
+
+**Display**: "LK204-25" \\\
+
+**Port**: serial device the Palm is attached to (e.g."/dev/ttyS2") \\\
+
+**Speed**: "19200" (fixed) \\\
+
+
+----
+

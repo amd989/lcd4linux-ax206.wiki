@@ -3,7 +3,7 @@
 [Logic Way GmbH](http://www.logicway.de/pages/mde-hardware.shtml#ABP.AMC)
 offers the ABP08 (RS232) and ABP09 (USB) appliance control panels with a 3x16 text LCD display.
 
-At the moment the driver supports text output, [keypad](widget_keypad.md) usage, background color definition.
+At the moment the driver supports text output, [keypad](widget_keypad) usage, background color definition.
 The panel's clock is automatically synchronized from the PC.
 The panel has an built-in switch contact that can be used to scheduled power-on the computer when switched off.
 

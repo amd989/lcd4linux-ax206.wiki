@@ -11,16 +11,16 @@ The output file is first created with a '.tmp' extension, this temporary file wi
 The driver needs/supports the following entries in lcd4linux.conf:
 
 **Display**: must be either "PPM" or "PNG" \<br>
-**size**: [:columns](columns.md)x[:rows](rows.md), e.g. "20x4" \<br>
-**font**: [:xrex](xrex.md)x[:yres](yres.md), at the moment only "5x8" and "6x8" supported. \<br>
-**pixel**: [:pixelsize](pixelsize.md)+[:pixelgap](pixelgap.md), e.g. "5+1" \<br>
-**gap**: [gap](row.md)x[gap](column.md), e.g. "3x3" \<br>
+**size**: [:columns](columns)x[:rows](rows), e.g. "20x4" \<br>
+**font**: [:xrex](xrex)x[:yres](yres), at the moment only "5x8" and "6x8" supported. \<br>
+**pixel**: [:pixelsize](pixelsize)+[:pixelgap](pixelgap), e.g. "5+1" \<br>
+**gap**: [gap](row)x[gap](column), e.g. "3x3" \<br>
 **border**: border width \<br>
 **foreground**: color of an active LCD Pixel, must be #rrggbb \<br>
 **halfground**: color of an inactive LCD Pixel, must be #rrggbb \<br>
 **background**: backlight color, must be #rrggbb \<br>
 
-This may look weird, but it is weird. It's explained in detail on the [X11](X11.md) driver page.
+This may look weird, but it is weird. It's explained in detail on the [X11](X11) driver page.
 
 To display this png file continuosly in a web page, follow these instructions:
 

@@ -1,0 +1,47 @@
+====== Driver overview ======
+
+On this page the drivers and their possible hardware connections are listed.
+
+|**[[:Displays|Displays]]**|**RS232**|**i2c**|**parallel**|**USB**|**special**|
+|[[:BeckmannEgle|Beckmann+Egle]]'''|x| | | |
+|[[:BWCT|BWCT]]| | | |x|
+|[[:Crystalfontz|Crystalfontz]]|x| | | |
+|[[:Curses|Curses (Text)]]| | | | |command line|
+|[[:CwLinux|CwLinux]]|x| | |(serial2USB)|
+|[[:D4D|4D Systems]]|x| | | |
+|[[:EA232Graphic|Electronic Assembly RS232 Graphic]]|x| | | |
+|[[:G-15|G-15 : Z-10 : Dell M1730]]| | | |x|
+|[[:HD44780|Hitachi HD44780]]| |x|x|(LCD2USB) |
+|[[:Image|Image driver]]| | | | |PNG or PPM|
+|[[:IRLCD]]|x| | |x|
+|[[:LCD2USB]]|x| | |x|
+|[[:LCD-Linux|LCD-Linux]]|x| | | |
+|[[:LCDTerm|LCDTerm]]|x| | | |
+|[[:LEDMatrix|LEDMatrix]]| | | | |Ethernet|
+|[[:LPH7508]]| | |x| |
+|[[:LUI]]| | | |(with [[http://www.wallbraun-electronics.de/downloadssite/index.html|libLUIse]] from\\\
+Wallbraun Electronics)|
+|[[:LW_ABP]]|x| | |x|
+|[[:M50530|Mitsubishi M50530]]| | |x| |
+|[[:MatrixOrbital|MatrixOrbital]]|x| | | |
+|[[:MatrixOrbitalGX|MatrixOrbitalGX]]|x| | |x|
+|[[:MilfordInstruments|Milford Instruments]]|x| | | |
+|[[:Noritake|Noritake driver]]| | |x| |
+|[[:NULL|Null driver]]| | | | |/dev/null|
+|[[:PalmPilot|Palm Pilot]]|x| | |(serial2USB)|
+|[[:Pertelian]]|x| | | |
+|[[:PHAnderson]]|x| | | |
+|[[:picoLCD]]|x| | |x|
+|[[:RouterBoard|RouterBoard]]| | | | | IOSC0 port|
+|[[:SimpleLCD|SimpleLCD]]|x| | | |
+|[[:skyper|Skyper]]| | |([[:serdisplib|serdisplib]])| |
+|[[:st2205|st2205]]| | | |x|
+|[[:T6963|Toshiba T6963]]| | |x| |
+|[[:TREFON|TREFON USB LCD]]| | | |x|
+|[[:ULA_200|ULA 200]]| | | |x|
+|[[:USBHUB|USBHUB]]| | | |x|
+|[[:USBLCD|USBLCD]]| | | |x|
+|[[:VNC|VNC driver]]| | | | |VNC|
+|[[:WincorNixdorf|WincorNixdorf BA63 & BA66]]|x| | | |
+|[[:X11|X11 driver]]| | | | |X11|
+|[[:serdisplib|serdisplib]]|x|x|x|x|

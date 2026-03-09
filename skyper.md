@@ -6,7 +6,7 @@ NEC 21a display modules are controlled using an on-board SED1561 controller.
 
 For details about serdisplib itself, connecting and wiring, installation and so on go to the [nec21a](http://serdisplib.sourceforge.net/ser/nec21a.html) section of the [serdisplib project page](http://serdisplib.sourceforge.net).
 
-For details about the serdisplib driver of lcd4linux go to the [serdisplib](serdisplib.md) section of the LCD4Linux wiki.
+For details about the serdisplib driver of lcd4linux go to the [serdisplib](serdisplib) section of the LCD4Linux wiki.
 
 ---
 

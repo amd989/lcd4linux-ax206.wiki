@@ -2,8 +2,8 @@
 
 The LCD4Linux project uses two mailing lists. A public one for users, and a *private* one, reserved to developers.
 
-- **lcd4linux-users** : To subscribe just send a message with the subject 'subscribe' to [lcd4linux-users-request@lists.sourceforge.net](mailto_lcd4linux-users-request@lists.sourceforge.net.md).
-- **lcd4linux-devel** : If you want to stay tuned about the development of lcd4linux, just send a message with the subject 'subscribe' to [lcd4linux-devel-request@lists.sourceforge.net](mailto_lcd4linux-devel-request@lists.sourceforge.net.md).
+- **lcd4linux-users** : To subscribe just send a message with the subject 'subscribe' to [lcd4linux-users-request@lists.sourceforge.net](mailto_lcd4linux-users-request@lists.sourceforge.net).
+- **lcd4linux-devel** : If you want to stay tuned about the development of lcd4linux, just send a message with the subject 'subscribe' to [lcd4linux-devel-request@lists.sourceforge.net](mailto_lcd4linux-devel-request@lists.sourceforge.net).
 
 Note that most developers read lcd4linux-users too, so there's no need to post questions in both lists!
 

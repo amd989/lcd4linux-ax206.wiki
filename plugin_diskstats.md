@@ -39,7 +39,7 @@ The *delay* value specifies a period of time (in milliseconds) for a delta compu
 
 Note that the *device* field is interpreted as a *regular expression* (regex), if you use a regex you get the sum of all matching devices (e.g. `diskstats ('hd.', 'read_sectors', 500)` will return the sum of read sectors for hda, hdb, hdc, ...)
 
-**Kernel 2.4**: Kernel 2.4 does not provide a /proc/diskstats file. Use the *[proc_stat plugin](plugin_proc_stat.md)* instead!
+**Kernel 2.4**: Kernel 2.4 does not provide a /proc/diskstats file. Use the *[proc_stat plugin](plugin_proc_stat)* instead!
 
 ---
 

@@ -52,10 +52,10 @@ The plugin must contain at least 1 list. List may be empty (no value). Lists and
 
 | **name*** | must be unique, default: 'List1' for List1 ... |
 | --- | --- |
-| **limit*** | Maximal number of values this list may contain [:0..1000](0..1000.md), overwritten with initial number of values if above, default: 10 |
+| **limit*** | Maximal number of values this list may contain [:0..1000](0..1000), overwritten with initial number of values if above, default: 10 |
 | **optional* |
 \<br>
-# [:======#functions](======#functions.md)3. Functions
+# [:======#functions](======#functions)3. Functions
 \<br>
 All functions return -1 on error (e.g. plugin not active, wrong config, wrong indexes, name not found).
 
@@ -64,7 +64,7 @@ As usual on lcd4linux **indexing starts with 1**.
 \<br>
 | **Function** | **args** | **Description** |
 | --- | --- | --- |
-| **list::add(** *lst*, idx, val* **)** | 3 | add value to list, *idx* from [:1..size+1](1..size+1.md), returns -1 on error, else 0 |
+| **list::add(** *lst*, idx, val* **)** | 3 | add value to list, *idx* from [:1..size+1](1..size+1), returns -1 on error, else 0 |
 | **list::delete(** *lst*, idx* **)** | 2 | deletes value number *idx* from list |
 | **list::get(** *lst*, idx* **)** | 2 | returns value number *idx* in list *lst* |
 | **list::find(** *lst*, val* **)** | 2 | returns idx of value *val* in list *lst* or -1 if not found |

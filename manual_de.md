@@ -44,28 +44,28 @@ Wenn Probleme mit lcd4linux auftreten, kann das Programm mit **lcd4linux -Fvv** 
 
 Folgende Displays werden unterstützt:
 
-- [Beckmann+Egle](BeckmannEgle.md)
-- [BWCT](BWCT.md)
-- [Crystalfontz](Crystalfontz.md)
-- [CwLinux](CwLinux.md)
-- [Hitachi HD44780](HD44780.md)
-- [LCD-Linux](LCD-Linux.md)
-- [LCDTerm](LCDTerm.md)
-- [Image driver](Image.md)
-- [MatrixOrbital](MatrixOrbital.md)
-- [Milford Instruments](MilfordInstruments.md)
-- [Mitsubishi M50530](M50530.md)
-- [Null driver](NULL.md)
-- [Palm Pilot](PalmPilot.md)
-- [RouterBoard](RouterBoard.md)
-- [Toshiba T6963](T6963.md)
-- [Text (Curses)](Curses.md)
-- [USBLCD](USBLCD.md)
-- [X11 driver](X11.md)
+- [Beckmann+Egle](BeckmannEgle)
+- [BWCT](BWCT)
+- [Crystalfontz](Crystalfontz)
+- [CwLinux](CwLinux)
+- [Hitachi HD44780](HD44780)
+- [LCD-Linux](LCD-Linux)
+- [LCDTerm](LCDTerm)
+- [Image driver](Image)
+- [MatrixOrbital](MatrixOrbital)
+- [Milford Instruments](MilfordInstruments)
+- [Mitsubishi M50530](M50530)
+- [Null driver](NULL)
+- [Palm Pilot](PalmPilot)
+- [RouterBoard](RouterBoard)
+- [Toshiba T6963](T6963)
+- [Text (Curses)](Curses)
+- [USBLCD](USBLCD)
+- [X11 driver](X11)
 
-Dank des modularen Treiber-Konzepts von LCD4Linux sollte es sehr einfach sein, weitere Displays zu unterstützen. Wenn Du ein nicht unterstütztes Display besitzt, ein bisschen von C-Programmierung verstehst, über etwas freie Zeit verfügst und Deinen Namen hier lesen möchtest, schicke uns einfach ein [Email](mailto_lcd4linux-devel@lists.sourceforge.net.md).
+Dank des modularen Treiber-Konzepts von LCD4Linux sollte es sehr einfach sein, weitere Displays zu unterstützen. Wenn Du ein nicht unterstütztes Display besitzt, ein bisschen von C-Programmierung verstehst, über etwas freie Zeit verfügst und Deinen Namen hier lesen möchtest, schicke uns einfach ein [Email](mailto_lcd4linux-devel@lists.sourceforge.net).
 
-Genauere Informationen zu den unterstützten Displays und deren Konfiguration sind auf der [Displays-Seite](Displays.md) zu finden.
+Genauere Informationen zu den unterstützten Displays und deren Konfiguration sind auf der [Displays-Seite](Displays) zu finden.
 
 ---
 
@@ -84,7 +84,7 @@ Ein Parameter sieht folgendermaßen aus:
 name wert
 ```
 
-**WARNUNG**: Jeder Wert aus der Konfigurationsdatei wird als Ausdruck behandelt und daher ausgewertet (["evaluiert"](Evaluator.md)). Das bedeutet, dass ein Wert normalerweise in einfache Hochkomma eingeschlossen werden muss, damit er zu einer Zeichenkette (String) aufgelöst wird!
+**WARNUNG**: Jeder Wert aus der Konfigurationsdatei wird als Ausdruck behandelt und daher ausgewertet (["evaluiert"](Evaluator)). Das bedeutet, dass ein Wert normalerweise in einfache Hochkomma eingeschlossen werden muss, damit er zu einer Zeichenkette (String) aufgelöst wird!
 
 Einige Beispiele:
 
@@ -240,7 +240,7 @@ chown root.root
 
 ## DER EVALUATOR
 
-Der [Evaluator](Evaluator.md) ist das wohl aufregendste und wichtigste Feature in LCD4Linux. Kurz gesagt ist es ein Subsystem, welches Ausdrücke auswertet und deren Ergebnis zurückliefert. Fast alles in LCD4Linux passiert den Evaluator, also können Ausdrücke auch für nahezu alles verwendet werden!
+Der [Evaluator](Evaluator) ist das wohl aufregendste und wichtigste Feature in LCD4Linux. Kurz gesagt ist es ein Subsystem, welches Ausdrücke auswertet und deren Ergebnis zurückliefert. Fast alles in LCD4Linux passiert den Evaluator, also können Ausdrücke auch für nahezu alles verwendet werden!
 
 Ein Ausdruck ist lediglich eine einfache Zeichenkette (string). Das Ergebnis eines Ausdruckes ist ebenfalls eine Zeichenkette. Intern verwendet der Evaluator für jeden Wert eine Zwei-Weg-Darstellung: abgespeichert wird als Zeichenkette und als Gleitkomma-Zahl (für mathematische Berechnungen). Eine Umwandlung zwischen diesen zwei Darstellungen erfolgt transparent: wenn eine Operation ein numerisches Argument erwartet (z.B. eine Addition), aber das Argument eine Zeichenkette ist, wird es in eine Gleitkomma-Zahl konvertiert (und umgekehrt).
 
@@ -277,7 +277,7 @@ Der Evaluator kann im interaktiven Modus von LCD4Linux leicht getestet werden: W
 
 **Funktionen**
 
-Der Evaluator besitzt keine eingebauten Funktionen, diese können aber von [Plugins](Plugins.md) zur Verfügung gestellt werden. Ein Plugin kann eine explizite Funktion sein, Display-Treiber können aber ebenfalls Funktionen hinzufügen (alle spezifischen Display-Features werden als Plugins implementiert, z.B. Kontrast, Hintergrundbeleuchtung, GPO's, Temperatur-Sensoren, Lüfter-Drehzahl lesen und setzen, usw.). Eine genaue Beschreibung dazu gibt es in der [Dokumentation](Displays.md) des betreffenden Display-Treiber.
+Der Evaluator besitzt keine eingebauten Funktionen, diese können aber von [Plugins](Plugins) zur Verfügung gestellt werden. Ein Plugin kann eine explizite Funktion sein, Display-Treiber können aber ebenfalls Funktionen hinzufügen (alle spezifischen Display-Features werden als Plugins implementiert, z.B. Kontrast, Hintergrundbeleuchtung, GPO's, Temperatur-Sensoren, Lüfter-Drehzahl lesen und setzen, usw.). Eine genaue Beschreibung dazu gibt es in der [Dokumentation](Displays) des betreffenden Display-Treiber.
 
 Funktionen können eine fixe oder eine variable Anzahl von Parametern haben, das hängt von der Implementierung ab und wird detailliert in der entsprechenden Dokumentation beschrieben.
 
@@ -543,44 +543,44 @@ Zu beachten ist, dass es beliebig viele Layout-Abschnitte geben kann, aber einer
 
 ## PLUGINS
 
-Der [Evaluator](Evaluator.md) kann durch zusätzliche 'Funktionen' erweitert werden, diese Erweiterungen nennt man 'Plugins'. Jedes Plugin stellt zumindest eine Funktion zur Verfügung. Wenn es zusätzliche, vom Display-Treiber bereitgestellte Funktionen gibt, findet man diese Information in der jeweiligen [Treiber-Dokumentation](Displays.md).
+Der [Evaluator](Evaluator) kann durch zusätzliche 'Funktionen' erweitert werden, diese Erweiterungen nennt man 'Plugins'. Jedes Plugin stellt zumindest eine Funktion zur Verfügung. Wenn es zusätzliche, vom Display-Treiber bereitgestellte Funktionen gibt, findet man diese Information in der jeweiligen [Treiber-Dokumentation](Displays).
 
 Wenn ein Plugin nur eine Funktion bereitstellt, wird die Funktion wie das Plugin selbst benannt. Wenn es mehrere Funktionen zur Verfügung stellt, besitzt jede Funktion ein Prefix 'plugin_name::'. Das ist notwendig, um in Zukunft automatisches Laden verwenden zu können (im Moment sind alle Plugins statisch zum Executable gelinkt. Irgendwann in der Zukunft wird ein dynamisches Laden auf Anforderung von Plugins unterstützt werden).
 
-Verfügbare Plugins (genauere Informationen auf der [Plugin-Seite](Plugins.md)):
+Verfügbare Plugins (genauere Informationen auf der [Plugin-Seite](Plugins)):
 
-- [APM plugin](plugin_apm.md)
-- [Config plugin](plugin_cfg.md)
-- [:proc:cpuinfo plugin](plugin_cpuinfo.md)
-- [:proc:diskstats plugin](plugin_diskstats.md)
-- [DVB plugin](plugin_dvb.md)
-- [exec (external command) plugin](plugin_exec.md)
-- [file reading plugin](plugin_file.md)
-- [gps nmea data parser](plugin_gps.md)
-- [I2C sensors plugin](plugin_i2c_sensors.md)
-- [ISDN Monitor plugin](plugin_imon.md)
-- [ISDN plugin](plugin_isdn.md)
-- [:proc:loadavg plugin](plugin_loadavg.md)
-- [mathematical functions plugin](plugin_math.md)
-- [:proc:meminfo plugin](plugin_meminfo.md)
-- [MPd (Music Player daemon) plugin](plugin_mpd.md)
-- [MySQL plugin](plugin_mysql.md)
-- [:proc:net:dev plugin](plugin_netdev.md)
-- [POP plugin](plugin_pop3.md)
-- [PPP plugin](plugin_ppp.md)
-- [:proc:stat plugin](plugin_proc_stat.md)
-- [Example plugin](plugin_sample.md)
-- [SETI plugin](plugin_seti.md)
-- [string functions plugin](plugin_string.md)
-- [Test plugin](plugin_test.md)
-- [Time plugin](plugin_time.md)
-- [uname plugin](plugin_uname.md)
-- [uptime plugin](plugin_uptime.md)
-- [WLAN plugin](plugin_wireless.md)
-- [XMMS plugin](plugin_xmms.md)
+- [APM plugin](plugin_apm)
+- [Config plugin](plugin_cfg)
+- [:proc:cpuinfo plugin](plugin_cpuinfo)
+- [:proc:diskstats plugin](plugin_diskstats)
+- [DVB plugin](plugin_dvb)
+- [exec (external command) plugin](plugin_exec)
+- [file reading plugin](plugin_file)
+- [gps nmea data parser](plugin_gps)
+- [I2C sensors plugin](plugin_i2c_sensors)
+- [ISDN Monitor plugin](plugin_imon)
+- [ISDN plugin](plugin_isdn)
+- [:proc:loadavg plugin](plugin_loadavg)
+- [mathematical functions plugin](plugin_math)
+- [:proc:meminfo plugin](plugin_meminfo)
+- [MPd (Music Player daemon) plugin](plugin_mpd)
+- [MySQL plugin](plugin_mysql)
+- [:proc:net:dev plugin](plugin_netdev)
+- [POP plugin](plugin_pop3)
+- [PPP plugin](plugin_ppp)
+- [:proc:stat plugin](plugin_proc_stat)
+- [Example plugin](plugin_sample)
+- [SETI plugin](plugin_seti)
+- [string functions plugin](plugin_string)
+- [Test plugin](plugin_test)
+- [Time plugin](plugin_time)
+- [uname plugin](plugin_uname)
+- [uptime plugin](plugin_uptime)
+- [WLAN plugin](plugin_wireless)
+- [XMMS plugin](plugin_xmms)
 
 ---
 
-Für Beispiele zu allen Optionen und deren Verwendung bitte die [Beispielkonfiguration](lcd4linux_conf.md) heranziehen.
+Für Beispiele zu allen Optionen und deren Verwendung bitte die [Beispielkonfiguration](lcd4linux_conf) heranziehen.
 
 ---

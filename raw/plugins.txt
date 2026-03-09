@@ -1,0 +1,52 @@
+====== Plugins ======
+
+The [[:Evaluator|Evaluator]] can be extended with additional 'functions', these extensions are called 'Plugins'. Every plugin provides at least one function. There may be additional functions provided by the display driver, you'll find this information in the [[:Displays|driver documentation]].
+
+If a plugin provides only one function, the function is named like the plugin itself. If it provides more functions, every function has a prefix 'plugin_name::'. This is necessary to allow auto-loading in the future (at the moment, all plugins are linked statically to the executable. Someday in the future, we will support dynamic on-demand loading of plugins).
+
+  * **[[:plugin_apm|APM plugin]]**
+  * **[[:plugin_asterisk|Asterisk plugin]]**
+  * **[[:plugin_cfg|Config plugin]]**
+  * **[[:plugin_cpuinfo|:proc:cpuinfo plugin]]**
+  * **[[:plugin_diskstats|:proc:diskstats plugin]]**
+  * **[[:plugin_dvb|DVB plugin]]**
+  * **[[:plugin_exec|exec (external command) plugin]]**
+  * **[[:plugin_fifo|FIFO plugin]]**
+  * **[[:plugin_file|file reading plugin]]**
+  * **[[:plugin_gps|GPS (NMEA) plugin]]**
+  * **[[:plugin_hddtemp|hddtemp (hard disk temperature)]]**
+  * **[[:plugin_huawei|HUAWEI plugin]]**
+  * **[[:plugin_i2c_sensors|I2C sensors plugin]]**
+  * **[[:plugin_iconv|iconv (charset converter) plugin]]**
+  * **[[:plugin_imon|ISDN Monitor (imon) plugin]]**
+  * **[[:plugin_isdn|ISDN plugin]]**
+  * **[[:plugin_kvv|KVV plugin]]**
+  * **[[:plugin_loadavg|:proc:loadavg plugin]]**
+  * **[[:plugin_math|mathematical functions plugin]]**
+  * **[[:plugin_meminfo|:proc:meminfo plugin]]**
+  * **[[:plugin_mpd|MPd plugin]]**
+  * **[[:plugin_mpris_dbus|MPRIS plugin]]**
+  * **[[:plugin_mysql|MySQL plugin]]**
+  * **[[:plugin_netdev|:proc:net:dev plugin]]**
+  * **[[:plugin_netinfo|netinfo plugin]]**
+  * **[[:plugin_pop3|POP plugin]]**
+  * **[[:plugin_ppp|PPP plugin]]**
+  * **[[:plugin_proc_stat|:proc:stat plugin]]**
+  * **[[:plugin_python|Python plugin]]**
+  * **[[:plugin_qnaplog|Qnaplog plugin]]**
+  * **[[:plugin_raspi|RasPi plugin]]**
+  * **[[:plugin_sample|Example plugin]]**
+  * **[[:plugin_seti|SETI plugin]]**
+  * **[[:plugin_statfs|statfs plugin]]**
+  * **[[:plugin_string|string functions plugin]]**
+  * **[[:plugin_test|Test plugin]]**
+  * **[[:plugin_time|Time plugin]]**
+  * **[[:plugin_uname|uname plugin]]**
+  * **[[:plugin_uptime|uptime plugin]]**
+  * **[[:plugin_wireless|WLAN plugin]]**
+  * **[[:plugin_xmms|XMMS plugin]]**
+
+  * **[[:plugin_howto|How to write new plugins]]**
+
+----
+

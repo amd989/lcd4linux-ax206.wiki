@@ -9,8 +9,8 @@ This Plugin is not part of the current lcd4linux. This wiki entry was created fo
 # Plugin Run
 \<br>
 # 1. Description
-Plugin Run supplies a way to start & kill executables. These actions may be triggered by button press ([Keypad](widget_keypad.md), [plugin Control](plugin_control.md)) or [timer events](widget_timer.md).\<br>
-It doesn't [collect any output](plugin_exec.md) of these processes. Instead of this it supplies the following features:
+Plugin Run supplies a way to start & kill executables. These actions may be triggered by button press ([Keypad](widget_keypad), [plugin Control](plugin_control)) or [timer events](widget_timer).\<br>
+It doesn't [collect any output](plugin_exec) of these processes. Instead of this it supplies the following features:
 
 - kill processes after a given time
 - evaluates callback expression after process died
@@ -47,15 +47,15 @@ The started process is set to process group leader (pgid = pid) - see run::kill(
 If *duration* was set to 0, the started process may run for unlimited time. Otherwise the process get signal SIGTERM after the number of seconds given by *duration*.
 If this doesn't terminate the process, SIGKILL will be sent after the next second.
 
-Example (e.g. in an *expression* of [Widget Timer](widget_timer.md) or in an [action within the plugin Layout](plugin_layout#actions.md).):
+Example (e.g. in an *expression* of [Widget Timer](widget_timer) or in an [action within the plugin Layout](plugin_layout#actions).):
 ```
 varId = run::run(0,'beep','-f',varHertz,'-l', varSeconds * 1000)
 ```
 
 **run::call(callback, duration, program, [arg1, [arg2, ...)**
 
-This function will do the same as run::run(...) with one addition: If the started process has finished the expression given by *callback* will be [evaluated](Evaluator.md).
-This can be used to modify variables, activate a notification LED or [switch a layout](plugin_layout.md) or to do something else.
+This function will do the same as run::run(...) with one addition: If the started process has finished the expression given by *callback* will be [evaluated](Evaluator).
+This can be used to modify variables, activate a notification LED or [switch a layout](plugin_layout) or to do something else.
 
 The callback will be evaluated after the process died but before its removed from the list with all its values (id, pid, command, exit value). So this is the only place where a call of run::exitval(...) should be used.
 
@@ -93,13 +93,13 @@ This function should only be used within the callback expression of run::call().
 \<br>
 # 4. Example
 
-Download: [sample_layout_3.conf](raw-attachment_wiki_plugin_run_sample_layout_3.conf.md)
+Download: [sample_layout_3.conf](raw-attachment_wiki_plugin_run_sample_layout_3.conf)
 
-This example is written for a [Curses driver](Curses.md). So no real LCD is needed for testing. It also allows the use of the keyboard (arrow keys: left, right, up).
-If the real display has no keypad the [Control plugin](plugin_control.md) may be used.
+This example is written for a [Curses driver](Curses). So no real LCD is needed for testing. It also allows the use of the keyboard (arrow keys: left, right, up).
+If the real display has no keypad the [Control plugin](plugin_control) may be used.
 
 The example is a little timer. After setting the duration and starting the timer by arrow keys the program *sleep* will be started and some process infos will be shown. If the process has finished or has been terminated its exit value will be shown and a short notification sound will be made if the program *beep* is installed.
 
-Use [option -f](Manual#USAGE.md) to activate these configuration files.
+Use [option -f](Manual#USAGE) to activate these configuration files.
 
-This example also makes use of [plugin Layout](plugin_layout.md). The layout index is displayed in the upper left corner of all layouts, to make it easy to find the matching part in the config file.
+This example also makes use of [plugin Layout](plugin_layout). The layout index is displayed in the upper left corner of all layouts, to make it easy to find the matching part in the config file.

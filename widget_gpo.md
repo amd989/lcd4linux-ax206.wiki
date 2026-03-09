@@ -65,7 +65,7 @@ Layout TestGPO {
 }
 ```
 
-more sophisticated example using GPI: (tested on a [MatrixOrbital](MatrixOrbital.md) LK202)
+more sophisticated example using GPI: (tested on a [MatrixOrbital](MatrixOrbital) LK202)
 
 ```
 Widget Fan_Set {

@@ -2,11 +2,11 @@
 
 This driver supports the USB to HD44780 interface module by [Robin Adams IT services](http://www.usblcd.de).
 
-**Note**: All USBLCD's seem to be unavailable for months now... You may have a look at the [BWCT USB-to-LCD adapters](http://bwct.de/lcd.html) which provide a similar solution, and are supported by LCD4Linux using the [BWCT driver](BWCT.md). Another (probably cheaper) alternative would be the do-it-yourself [LCD2USB](http://www.harbaum.org/till/lcd2usb) interface developed by Till Harbaum; of course there's a [LCD4Linux driver](LCD2USB.md) available..
+**Note**: All USBLCD's seem to be unavailable for months now... You may have a look at the [BWCT USB-to-LCD adapters](http://bwct.de/lcd.html) which provide a similar solution, and are supported by LCD4Linux using the [BWCT driver](BWCT). Another (probably cheaper) alternative would be the do-it-yourself [LCD2USB](http://www.harbaum.org/till/lcd2usb) interface developed by Till Harbaum; of course there's a [LCD4Linux driver](LCD2USB) available..
 
 LCD4Linux communicates with the USBLCD over a kernel driver. This driver is part of the standard kernel since 2.4.20-pre7 (2.5.32). If you have an older USBLCD (Version 1.10 or 1.11) you have to download a special kernel driver from http://www.usblcd.de because the USB device ID has changed.
 
-While I developed the [BWCT driver](BWCT.md), I realized how easy libusb programming is, and I integrated an alternative libusb interface in the USBLCD driver, too. You decide which method to use by specifying 'libusb' as the *Port* in the Display section.
+While I developed the [BWCT driver](BWCT), I realized how easy libusb programming is, and I integrated an alternative libusb interface in the USBLCD driver, too. You decide which method to use by specifying 'libusb' as the *Port* in the Display section.
 
 Some comments on the libusb method:
 

@@ -10,9 +10,9 @@ This program is not part of the current lcd4linux. This wiki entry was created f
 \<br>
 # 1. Description
 
-[This external program](https://github.com/c-max/ctrl/archive/master.zip) is a Controller to interact with the [Control plugin](plugin_control.md).
+[This external program](https://github.com/c-max/ctrl/archive/master.zip) is a Controller to interact with the [Control plugin](plugin_control).
 
-It reads bytes form a FIFO and writes these bytes to stdout. This may be used to control LCD4Linux from several external scripts (may be started with [plugin Run](plugin_run.md)).
+It reads bytes form a FIFO and writes these bytes to stdout. This may be used to control LCD4Linux from several external scripts (may be started with [plugin Run](plugin_run)).
 
 # 2. Download and make
 
@@ -51,7 +51,7 @@ echo -n -e "\xff" > /tmp/ctrl.fifo
 
 # 4. Configuration
 
-The structure in the config-file looks like this example which configures a FIFO controller to navigate within [different Layouts](plugin_layout.md):
+The structure in the config-file looks like this example which configures a FIFO controller to navigate within [different Layouts](plugin_layout):
 
 ```
 Plugin Control {

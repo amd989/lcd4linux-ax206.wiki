@@ -22,7 +22,7 @@ An archive of both mailinglists is available at http://sourceforge.net/mail?grou
 
 ### Development Team
 
-- [Michael Reinelt](mailto_michael@reinelt.co.at.md): Project leader
+- [Michael Reinelt](mailto_michael@reinelt.co.at): Project leader
 - Herbert Rosmanith: Crystalfontz driver, X11 driver
 - Leo Tötsch: WWW driver,some clients
 - Luis F. Correia: uClibc compatibility, PID file handling

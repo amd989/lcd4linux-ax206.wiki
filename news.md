@@ -8,10 +8,10 @@ Due to being very busy with building a house for my family, there's been few pro
 
 These are the major changes since 0.10.0:
 
-- new drivers: [CwLinux](CwLinux.md) CW12832, [:PHAnderson](PHAnderson.md) serial-to-HD44780 adapter boards, [ULA200](ULA_200.md), [4D Systems](D4D.md) serial displays, [:IRLCD](IRLCD.md), [picoLCD Graphic](picoLCD.md), [:st2205](st2205.md), [:Pertelian](Pertelian.md)
-- new plugins: [netinfo](plugin_netinfo.md), [netdev](plugin_netdev.md), [w1retap](plugin_w1retap.md), [hddtemp](plugin_hddtemp.md), [strftime_tz](plugin_time.md), [FIFO](plugin_fifo.md), [asterisk](plugin_asterisk.md), [button_exec](plugin_button_exec.md), [gps](plugin_gps.md)
-- [:Evaluator](Evaluator.md) enhancements: string relational operators (eq, ne, gt, ge, lt, le), short circuit evaluation
-- other enhancements: update charset for [:Crystalfontz](Crystalfontz.md) Model 632 and 634, keypad support for lcm162, pingpong scrolling, automatic marquee scrolling, buttons for [:X11](X11.md) driver, major [MPD](plugin_mpd.md) enhancements
+- new drivers: [CwLinux](CwLinux) CW12832, [:PHAnderson](PHAnderson) serial-to-HD44780 adapter boards, [ULA200](ULA_200), [4D Systems](D4D) serial displays, [:IRLCD](IRLCD), [picoLCD Graphic](picoLCD), [:st2205](st2205), [:Pertelian](Pertelian)
+- new plugins: [netinfo](plugin_netinfo), [netdev](plugin_netdev), [w1retap](plugin_w1retap), [hddtemp](plugin_hddtemp), [strftime_tz](plugin_time), [FIFO](plugin_fifo), [asterisk](plugin_asterisk), [button_exec](plugin_button_exec), [gps](plugin_gps)
+- [:Evaluator](Evaluator) enhancements: string relational operators (eq, ne, gt, ge, lt, le), short circuit evaluation
+- other enhancements: update charset for [:Crystalfontz](Crystalfontz) Model 632 and 634, keypad support for lcm162, pingpong scrolling, automatic marquee scrolling, buttons for [:X11](X11) driver, major [MPD](plugin_mpd) enhancements
 
 Have fun!
 
@@ -19,21 +19,21 @@ Have fun!
 
 ## 2007-04-30 LCD4Linux-0.10.1-RC2 released
 
-Today I put together the second Release Cadidate of LCD4Linux-0.10.1. You can download it [here](Download.md). If you are using Subversion, you can use the branch *0.10.1*.
+Today I put together the second Release Cadidate of LCD4Linux-0.10.1. You can download it [here](Download). If you are using Subversion, you can use the branch *0.10.1*.
 
 There are only few changes since 0.10.1-RC1:
 
-- [:widget_bar](widget_bar.md) nasty typo fixed
+- [:widget_bar](widget_bar) nasty typo fixed
 - compilation with kernel 2.6.21 fixed
-- [:plugin_mpd](plugin_mpd.md) new functions and some fixes
-- [:CwLinux](CwLinux.md) keypad and firmware support
-- [:plugin_proc_stat](plugin_proc_stat.md) new subfields iowait, irq and softirq for Kernel 2.6 added
-- [:plugin_file](plugin_file.md) bug with empty files fixed
-- [:Crystalfontz](Crystalfontz.md) keypad support for 631 fixed
-- [:picoLCD](picoLCD.md) linker error fixed
-- [:plugin_imon](plugin_imon.md) new functions imon::quantity and imon::status
+- [:plugin_mpd](plugin_mpd) new functions and some fixes
+- [:CwLinux](CwLinux) keypad and firmware support
+- [:plugin_proc_stat](plugin_proc_stat) new subfields iowait, irq and softirq for Kernel 2.6 added
+- [:plugin_file](plugin_file) bug with empty files fixed
+- [:Crystalfontz](Crystalfontz) keypad support for 631 fixed
+- [:picoLCD](picoLCD) linker error fixed
+- [:plugin_imon](plugin_imon) new functions imon::quantity and imon::status
 - compiler warnings on x86_64 fixed
-- [:plugin_string](plugin_string.md) strstr() and substr() added.
+- [:plugin_string](plugin_string) strstr() and substr() added.
 
 Any feedback on this release candidate is welcome!
 
@@ -41,20 +41,20 @@ Any feedback on this release candidate is welcome!
 
 ## 2007-02-24 LCD4Linux-0.10.1-RC1 released
 
-Thanks to Martin Hejl (who kicked me in the ass) I put together the first Release Cadidate of LCD4Linux-0.10.1. You can download it [here](Download.md). If you are using Subversion, a branch called *0.10.1* has been created.
+Thanks to Martin Hejl (who kicked me in the ass) I put together the first Release Cadidate of LCD4Linux-0.10.1. You can download it [here](Download). If you are using Subversion, a branch called *0.10.1* has been created.
 
 Here's a short (and probably incomplete) list of changes since 0.10.0:
 
-- [GPO](widget_gpo.md)'s are back!
-- new drivers: [:WincorNixdorf](WincorNixdorf.md), [:LPH7508](LPH7508.md), [Crystalfontz CF635](Crystalfontz.md), [LUIse](LUI.md), [:LCD2USB](LCD2USB.md), [:LEDMatrix](LEDMatrix.md), [:USBHUB](USBHUB.md), [Logitech G-15](G-15.md), [:picoLCD](picoLCD.md), [Electronic Assembly](EA232Graphic.md)
-- updated drivers: [:TREFON](TREFON.md), [:Crystalfontz](Crystalfontz.md), [:BWCT](BWCT.md), [:LCD-Linux](LCD-Linux.md), [:serdisplib](serdisplib.md), [:M50530](M50530.md), [:T6963](T6963.md)
-- new widgets: [Image](widget_image.md), [Timer](widget_timer.md), [Keypad](widget_keypad.md), [GPO](widget_gpo.md)
-- new plugins: [file](plugin_file.md), [mpd](plugin_mpd.md), [string::strupper()](plugin_string.md), [KVV](plugin_kvv.md), [iconv](plugin_iconv.md)
+- [GPO](widget_gpo)'s are back!
+- new drivers: [:WincorNixdorf](WincorNixdorf), [:LPH7508](LPH7508), [Crystalfontz CF635](Crystalfontz), [LUIse](LUI), [:LCD2USB](LCD2USB), [:LEDMatrix](LEDMatrix), [:USBHUB](USBHUB), [Logitech G-15](G-15), [:picoLCD](picoLCD), [Electronic Assembly](EA232Graphic)
+- updated drivers: [:TREFON](TREFON), [:Crystalfontz](Crystalfontz), [:BWCT](BWCT), [:LCD-Linux](LCD-Linux), [:serdisplib](serdisplib), [:M50530](M50530), [:T6963](T6963)
+- new widgets: [Image](widget_image), [Timer](widget_timer), [Keypad](widget_keypad), [GPO](widget_gpo)
+- new plugins: [file](plugin_file), [mpd](plugin_mpd), [string::strupper()](plugin_string), [KVV](plugin_kvv), [iconv](plugin_iconv)
 - *dynamic properties* for most widgets (evaluated at runtime)
 - **bold** font for graphic displays
-- [Layers](Layout.md)
+- [Layers](Layout)
 - graphic subsystem changed to full-color RGBA
-- [:HD44780](HD44780.md) power supply from parport
+- [:HD44780](HD44780) power supply from parport
 - lots of minor fixes and enhancements
 
 Any feedback on this release candidate is welcome!
@@ -63,9 +63,9 @@ Any feedback on this release candidate is welcome!
 
 ## 2007-01-14 LCD4Linux switched from CVS@!SourceForge to SVN@Trac
 
-Finally I decided to migrate the whole repository (with history! thanks to [Tailor](http://darcs.net/DarcsWiki/Tailor) and Sam!) from the SourceForge CVS repository to a Subversion repository managed by Trac. Now the [Source Browser](browser_.md) and [Time Line](.._timeline.md) are filled with life, and I think this looks great!
+Finally I decided to migrate the whole repository (with history! thanks to [Tailor](http://darcs.net/DarcsWiki/Tailor) and Sam!) from the SourceForge CVS repository to a Subversion repository managed by Trac. Now the [Source Browser](browser_) and [Time Line](.._timeline) are filled with life, and I think this looks great!
 
-Please have a look at the [Download page](Download.md) for details on how to use the subversion repository!
+Please have a look at the [Download page](Download) for details on how to use the subversion repository!
 
 Note that the CVS repository on SourceForge will **not** be updated any longer; I'm looking forward to close it somehow...
 
@@ -75,15 +75,15 @@ Note that the CVS repository on SourceForge will **not** be updated any longer; 
 
 ![](images/LEDMatrix-splash.jpg)
 
-Till Harbaum (the guy behind [LCD2USB](LCD2USB.md)) developed a **real big** LED display called [LEDMATRIX](http://www.harbaum.org/till/ledmatrix), and added [support](LEDMatrix.md) for it to LCD4Linux. Now, that's what I call a *huge display* :-)
+Till Harbaum (the guy behind [LCD2USB](LCD2USB)) developed a **real big** LED display called [LEDMATRIX](http://www.harbaum.org/till/ledmatrix), and added [support](LEDMatrix) for it to LCD4Linux. Now, that's what I call a *huge display* :-)
 
 ---
 
 ## 2006-06-26 CVS hostname on SourceForge changed!
 
-The [SourceForge](http://sourceforge.net) Team did rearrange their CVS servers lately, so the hostname for (anonymous and developer) CVS access did change! The correct CVS hostname for lcd4linux is **lcd4linux.cvs.sourceforge.net**. See the [download page](Download.md) for details.
+The [SourceForge](http://sourceforge.net) Team did rearrange their CVS servers lately, so the hostname for (anonymous and developer) CVS access did change! The correct CVS hostname for lcd4linux is **lcd4linux.cvs.sourceforge.net**. See the [download page](Download) for details.
 
-Edit 2007-01-14: Forget about that. We switched to Subversion, and the repository is managed by Trac. See the [download page](Download.md) for details.
+Edit 2007-01-14: Forget about that. We switched to Subversion, and the repository is managed by Trac. See the [download page](Download) for details.
 
 ---
 
@@ -103,13 +103,13 @@ Since 2006-04-12 the hardware page for c't includ usb display are added to the s
 
 ![](images/LCD2USB.jpg)
 
-Till Harbaum developed a cheap (about 5 to 10 Euros without display and pcb) do-it-yourself [USB adapter](http://www.harbaum.org/till/lcd2usb) for HD44780-based displays, and wrote a [LCD4Linux driver](LCD2USB.md). Amazing!
+Till Harbaum developed a cheap (about 5 to 10 Euros without display and pcb) do-it-yourself [USB adapter](http://www.harbaum.org/till/lcd2usb) for HD44780-based displays, and wrote a [LCD4Linux driver](LCD2USB). Amazing!
 
 ---
 
 ## 2006-01-05 LCD4Linux goes graphic!
 
-Thanks to Theo Schneider, we got a [driver](LUI.md) for these really nice displays from [LCDShop24](http://tilofranz.net/lcdshop/) using the **LCD-USB-Interface** by [Wallbraun Electronics](http://wallbraun-electronics.de).
+Thanks to Theo Schneider, we got a [driver](LUI) for these really nice displays from [LCDShop24](http://tilofranz.net/lcdshop/) using the **LCD-USB-Interface** by [Wallbraun Electronics](http://wallbraun-electronics.de).
 
 ![](images/LUI1micro.jpg)
 
@@ -127,9 +127,9 @@ This is a real shame.
 
 ## 2005-12-19 GPO's are back!
 
-Support for GPO's (General Purpose Output's) has been added to lcd4linux again. At the time of writing this, only the [HD44780](HD44780.md) and [LPH7508](LPH7508.md) drivers have support for GPO's, but the framework is done, and other drivers will follow soon!
+Support for GPO's (General Purpose Output's) has been added to lcd4linux again. At the time of writing this, only the [HD44780](HD44780) and [LPH7508](LPH7508) drivers have support for GPO's, but the framework is done, and other drivers will follow soon!
 
-GPO's are treated as a special form of [widgets](widget_gpo.md) and are mapped in the [layout](Layout.md) section.
+GPO's are treated as a special form of [widgets](widget_gpo) and are mapped in the [layout](Layout) section.
 
 ---
 
@@ -208,7 +208,7 @@ Thanks to Sebastian, lcd4linux compiles and runs on MIPS embedded linux!
 
 ![](images/mipsel-med.jpg)
 
-What you see [here](https://ssl.bulix.org/projects/lcd4linux/attachment/wiki/News/mipsel-big.jpg) is a Asus WLAN-Harddisk, where the firmware has been replaced with linux. LCD4Linux controls a [BWCT](BWCT.md) USB display.
+What you see [here](https://ssl.bulix.org/projects/lcd4linux/attachment/wiki/News/mipsel-big.jpg) is a Asus WLAN-Harddisk, where the firmware has been replaced with linux. LCD4Linux controls a [BWCT](BWCT) USB display.
 
 This is cool stuff, isn't it?
 

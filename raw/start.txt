@@ -1,0 +1,38 @@
+====== LCD4Linux ======
+
+Welcome to the LCD4Linux project wiki.\\
+
+LCD4Linux is a small program that grabs information from the kernel and some subsystems and displays it on an external //liquid crystal display//.
+
+----
+
+====== Menu ======
+
+  * **[[:News|News]]** from the LCD4Linux developers
+  * **[[:Features|Features]]** of LCD4Linux : [[:Features_de|deutsche Übersetzung]]
+  * **[[:Wishlist|Wish list]]** for upcoming development of LCD4Linux
+  * **Developers corner:** [[:driver_howto|how to write a new driver]] and [[:plugin_howto|how to write a new plugin]]
+
+  * **Documentation** for the current release (0.10.0)
+    * **[[:Manual|Manual]]** ([[:Manual_de|deutsche Übersetzung]])
+    * **[[:Howto|Howto]]** ([[:Howto_de|deutsche Übersetzung]])
+    * **[[:FAQ|FAQ]]**: Frequently asked questions
+    * **[[:lcd4linux_conf|Configuration]]** lcd4linux.conf
+    * **[[:Evaluator|Evaluator]]**: the //brains// of LCD4Linux
+    * **[[:Layout|Widgets and Layout]]**: what to display, where and how...
+    * **[[:Displays|Displays]]** supported by LCD4Linux
+    * **[[:Plugins|Plugins]]**: Extensions to the Evaluator
+    * **[[:Sample_10|lcd4linux.conf.sample]]** for lcd4linux-0.10
+    * **{{linuxtage-ger.pdf|Presentation}}** on the [[http://www.linuxtage.at/|'Grazer LinuxTage 04']] (german, pdf) / {{linuxtage-ger.pdf|Präsentation}} auf den [[http://www.linuxtage.at/|'Grazer LinuxTage 04']] (deutsch, pdf)
+
+  * **[[:Documentation_09|OLD Documentation]]** for LCD4Linux-0.9.*
+
+  * **[[:Download|Download Packages & Source Code]]** LCD4Linux
+  * **[[https://github.com/jmccrohan/lcd4linux|Unofficial GitHub Mirror of the Repository]]**
+  * **[[:MailingList|Mailing lists]]**: where to get help
+  * **[[:Credits|Credits]]**: development team, donations, contributors
+  * **[[:Logos|Logos]]**: if you want to mention LCD4Linux on your web page
+  * **[[:CoolStuff|Cool Stuff]]**: sexy pictures of LCD4Linux in operation
+  * **[[:Links|Links]]** to LCD related sites
+
+----

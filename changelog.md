@@ -25,12 +25,12 @@
 	  this a brightness setting:
 
 	  static int drv_pLG_backlight(int backlight) { unsigned char
-	  cmd[:2](2.md) = { 0x91 }; /* set backlight */
+	  cmd[:2](2) = { 0x91 }; /* set backlight */
 
 	  if (backlight < 0) backlight = 0; if (backlight > 255) backlight
 	  = 255;
 
-	  cmd[:1](1.md) = backlight; drv_pLG_send(cmd, 2);
+	  cmd[:1](1) = backlight; drv_pLG_send(cmd, 2);
 
 	  return backlight; }
 
@@ -120,7 +120,7 @@
 	  /trunk/plugin_button_exec.c: Mitigate format string exploits
 
 	  error: format not a string literal and no format arguments
-	  [:-Werror=format-security](-Werror=format-security.md)
+	  [:-Werror=format-security](-Werror=format-security)
 
 	  Signed-off-by: Jonathan McCrohan <jmccrohan@gmail.com>
 
@@ -132,7 +132,7 @@
 	  New functions were added in rev1171, but were not added to
 	  drv_generic_serial.h
 
-	  Fixes Debian buildd [:-Wimplicit-function-declaration](-Wimplicit-function-declaration.md) warnings.
+	  Fixes Debian buildd [:-Wimplicit-function-declaration](-Wimplicit-function-declaration) warnings.
 
 	  Signed-off-by: Jonathan McCrohan <jmccrohan@gmail.com>
 
@@ -229,7 +229,7 @@
 	  /trunk/configure, /trunk/configure.in, /trunk/drivers.m4,
 	  /trunk/drv.c, /trunk/drv_dpf.c, /trunk/smoketest.sh: DPF driver
 	  by Stefan Kuhne 8note that you need libdpf)
-	* /trunk/Makefile.am: [2:2](PATCH.md) gcc warnings by Jonathan McCrohan
+	* /trunk/Makefile.am: [2:2](PATCH) gcc warnings by Jonathan McCrohan
 	* /trunk/plugin_qnaplog.c: ATCH 1/2] gcc warnings by Jonathan
 	  McCrohan
 

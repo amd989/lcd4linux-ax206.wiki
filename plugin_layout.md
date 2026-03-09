@@ -10,7 +10,7 @@ This Plugin is not part of the current lcd4linux. This wiki entry was created fo
 \<br>
 # 1. Description
 The Plugin "Layout" makes it possible to switch between different layouts while runtime and create simple menus.\<br>
-The switching may be triggered by the [Timer Widget](widget_timer.md), [Keypad Widget](widget_keypad.md) or external controllers by using the [Control plugin](plugin_control.md).
+The switching may be triggered by the [Timer Widget](widget_timer), [Keypad Widget](widget_keypad) or external controllers by using the [Control plugin](plugin_control).
 \<br>
 \<br>
 # 2. Configuration
@@ -48,15 +48,15 @@ Plugin Layout {
 
 "active 1" activates the plugin. If it has not been activated all of its functions will return -1.
 
-The plugin must contain at least 1 group - each group at least 1 layout. Groups and layouts have to be numbered serially starting with 1. All layouts are [defined as usual](Layout.md) outside the plugin section and are referenced by name. A layout must be unique within the group but the same layout may be referenced in more than one group.
+The plugin must contain at least 1 group - each group at least 1 layout. Groups and layouts have to be numbered serially starting with 1. All layouts are [defined as usual](Layout) outside the plugin section and are referenced by name. A layout must be unique within the group but the same layout may be referenced in more than one group.
 
 **Main layout**
 
-The layout which is chosen as normal (= main layout) must not contain any visible widgets ([text](widget_text.md), [bar](widget_bar.md), [icon](widget_icon.md), [image](widget_image.md)). Therefore it is not useful to reference this layout in this plugin section. The main layout may contain invisible widgets: [timer](widget_timer.md), [gpo](widget_gpo.md), [keypad](widget_keypad.md). These widgets are active (if set active) independently of the currently shown layout.
+The layout which is chosen as normal (= main layout) must not contain any visible widgets ([text](widget_text), [bar](widget_bar), [icon](widget_icon), [image](widget_image)). Therefore it is not useful to reference this layout in this plugin section. The main layout may contain invisible widgets: [timer](widget_timer), [gpo](widget_gpo), [keypad](widget_keypad). These widgets are active (if set active) independently of the currently shown layout.
 
 **Switchable layouts**
 
-Layouts referenced by in this plugin (= switchable layouts) may contain the following widgets: [text](widget_text.md), [bar](widget_bar.md), [icon](widget_icon.md), [image](widget_image.md), [timer](widget_timer.md). Such a widget (inclusive [timer](widget_timer.md)) will be active if a layout that contains it is active. Switchable layouts must not contain the widgets [gpo](widget_gpo.md) and [keypad](widget_keypad.md). Layout1 of Group1 will be the first active layout per default.
+Layouts referenced by in this plugin (= switchable layouts) may contain the following widgets: [text](widget_text), [bar](widget_bar), [icon](widget_icon), [image](widget_image), [timer](widget_timer). Such a widget (inclusive [timer](widget_timer)) will be active if a layout that contains it is active. Switchable layouts must not contain the widgets [gpo](widget_gpo) and [keypad](widget_keypad). Layout1 of Group1 will be the first active layout per default.
 
 ## 2.2. Section Plugin Layout
 ## 
@@ -67,25 +67,25 @@ Layouts referenced by in this plugin (= switchable layouts) may contain the foll
 | --- | --- |
 | **initgroup*** | Name of the layout group that should be shown initially. (If not set: Group1) |
 | **initlayout*** | Name of the layout that should be shown initially.(If not set: Layout1 of initgroup) |
-| **<actions>*** | see [Actions](#actions.md) |
+| **<actions>*** | see [Actions](#actions) |
 | * *optional* |
 
 **Subsections**
-| **Groups** | see [Subsection Group](#group.md) |
+| **Groups** | see [Subsection Group](#group) |
 | --- | --- | --- |
 
-## [:======#group](======#group.md)2.3. Subsection Group
+## [:======#group](======#group)2.3. Subsection Group
 
 **Parameters:**
 
 | **name*** | Name of the layout group. Default 'Group1' for Group1, ... |
 | --- | --- |
-| **<actions>*** | see [Actions](#actions.md) |
+| **<actions>*** | see [Actions](#actions) |
 | * *optional* |
 
 **Subsections**
 
-| **Layouts** | see [Subsection Layout](#layout.md) |
+| **Layouts** | see [Subsection Layout](#layout) |
 | --- | --- | --- |
 
 ## 2.4. Subsection Layout
@@ -93,12 +93,12 @@ Layouts referenced by in this plugin (= switchable layouts) may contain the foll
 
 **Parameters:**
 
-| **name** | Name of the layout as set in the [layout definition](Layout#Layout.md) |
+| **name** | Name of the layout as set in the [layout definition](Layout#Layout) |
 | --- | --- | --- |
-| **<actions>*** | see [Actions](#actions.md) |
+| **<actions>*** | see [Actions](#actions) |
 | * *optional* |
 
-## [:======#actions](======#actions.md)2.5. Actions
+## [:======#actions](======#actions)2.5. Actions
 
 Actions are parameters whose values are expressions which will be evaluated when the action is triggered.
 \<br>\<br>These actions can be used to modify the function of button/timer events dependent on the current layout/group.
@@ -106,15 +106,15 @@ Actions are parameters whose values are expressions which will be evaluated when
 | **onenter*** | Triggered shortly after enter new group/layout. |
 | --- | --- |
 | **onexit*** | Triggered shortly before exit new group/layout. |
-| **confirm** | Triggered by [layout::confirm()](#functions.md) |
-| **cancel** | Triggered by [layout::cancel()](#functions.md) |
-| **up** | Triggered by [layout::up()](#functions.md) |
-| **down** | Triggered by [layout::down()](#functions.md) |
-| **left** | Triggered by [layout::left()](#functions.md) |
-| **right** | Triggered by [layout::right()](#functions.md) |
-| **action1** | Triggered by [layout::trigger('action1')](#functions.md) |
+| **confirm** | Triggered by [layout::confirm()](#functions) |
+| **cancel** | Triggered by [layout::cancel()](#functions) |
+| **up** | Triggered by [layout::up()](#functions) |
+| **down** | Triggered by [layout::down()](#functions) |
+| **left** | Triggered by [layout::left()](#functions) |
+| **right** | Triggered by [layout::right()](#functions) |
+| **action1** | Triggered by [layout::trigger('action1')](#functions) |
 | ... |
-| **action 20** | Triggered by [layout::trigger('action20')](#functions.md) |
+| **action 20** | Triggered by [layout::trigger('action20')](#functions) |
 | * only in subsection Group and Layout |
 
 The actions "onenter" and "onexit" will be triggered by a layout switch.
@@ -169,7 +169,7 @@ If the current group/layout is 'Group2'/'Layout_1', *x = x + 3* will be evaluate
 If *layout::action(17)* was called, no matching action would be found in this example. So no expression would be evaluated.
 \<br>
 \<br>
-# [:======#functions](======#functions.md)3. Functions
+# [:======#functions](======#functions)3. Functions
 \<br>
 All functions return -1 on error (e.g. plugin not active, wrong config, wrong indexes, name not found).
 \<br>
@@ -177,27 +177,27 @@ All functions return -1 on error (e.g. plugin not active, wrong config, wrong in
 | **Function** | **args** | **Description** |
 | --- | --- | --- |
 || **Layout info/switch** |
-| **layout::layout(** *[:[grp]([grp.md),lay]* **)** | 0..2 | Switch to layout or get index of current layout. See [below](#fct_layout.md) |
+| **layout::layout(** *[:[grp]([grp),lay]* **)** | 0..2 | Switch to layout or get index of current layout. See [below](#fct_layout) |
 | **layout::layoutname()** | 0 | name of current layout |
 | **layout::layouts()** | 0 | number of layouts in current group |
 | **layout::prev(** *loop* **)** | 1 | next layout of current group - no change if last layout of group and *loop* == 0, returns -1 on error, else 0 |
 | **layout::next(** *loop* **)** | 1 | previous layout of current groupName - no change if first layout of group and *loop* == 0, returns -1 on error, else 0 |
 || **Group info/switch** |
-| **layout::group(** *[:grp](grp.md)* **)** | 0..1 | Switch to group or get index of current group. See [below](#fct_group.md) |
+| **layout::group(** *[:grp](grp)* **)** | 0..1 | Switch to group or get index of current group. See [below](#fct_group) |
 | **layout::groupname()** | 0 | name of current group |
 | **layout::groups()** | 0 | number of groups |
-| **layout::prevgroup(** *loop, first* **)** | 2 | previos group, See [below](#fct_prevgroup.md) |
-| **layout::nextgroup(** *loop, first* **)** | 2 | next group, See [below](#fct_nextgroup.md) |
+| **layout::prevgroup(** *loop, first* **)** | 2 | previos group, See [below](#fct_prevgroup) |
+| **layout::nextgroup(** *loop, first* **)** | 2 | next group, See [below](#fct_nextgroup) |
 || **Action trigger** |
-| **layout::trigger(** arg **)** | 1 | See [Actions](#actions.md), Examples for value of arg: ` 'action17', 'confirm' `, returns 1 if action found, else 0 |
-| **layout::confirm()** | 0 | See [Actions](#actions.md), returns 1 if action found, else 0 |
-| **layout::cancel()** | 0 | See [Actions](#actions.md), returns 1 if action found, else 0 |
-| **layout::left()** | 0 | See [Actions](#actions.md), returns 1 if action found, else 0 |
-| **layout::right()** | 0 | See [Actions](#actions.md), returns 1 if action found, else 0 |
-| **layout::up()** | 0 | See [Actions](#actions.md), returns 1 if action found, else 0 |
-| **layout::down()** | 0 | See [Actions](#actions.md), returns 1 if action found, else 0 |
+| **layout::trigger(** arg **)** | 1 | See [Actions](#actions), Examples for value of arg: ` 'action17', 'confirm' `, returns 1 if action found, else 0 |
+| **layout::confirm()** | 0 | See [Actions](#actions), returns 1 if action found, else 0 |
+| **layout::cancel()** | 0 | See [Actions](#actions), returns 1 if action found, else 0 |
+| **layout::left()** | 0 | See [Actions](#actions), returns 1 if action found, else 0 |
+| **layout::right()** | 0 | See [Actions](#actions), returns 1 if action found, else 0 |
+| **layout::up()** | 0 | See [Actions](#actions), returns 1 if action found, else 0 |
+| **layout::down()** | 0 | See [Actions](#actions), returns 1 if action found, else 0 |
 \<br>
-![](images/[grp]([grp.md),lay)* **)**
+![](images/[grp]([grp),lay)* **)**
 \<br>
 | layout::layout() | returns index of current layout within current group |
 | --- | --- |
@@ -219,15 +219,15 @@ If first == 0, and group isn't active for the first time, the last active layout
 \<br>\<br>
 # 4. Examples
 \<br>
-All example are written for a [Curses driver](Curses.md). So no real LCD is needed for testing. It also allows the use of the keyboard to switch layouts.\<br>
-If the real display has no keypad, [Control plugin](plugin_control.md) may be used.
-\<br>\<br>Use [option -f](Manual#USAGE.md) to activate these configuration files.
+All example are written for a [Curses driver](Curses). So no real LCD is needed for testing. It also allows the use of the keyboard to switch layouts.\<br>
+If the real display has no keypad, [Control plugin](plugin_control) may be used.
+\<br>\<br>Use [option -f](Manual#USAGE) to activate these configuration files.
 \<br>\<br>The group and layout indexes are displayed in the upper left corner of all switchable layouts, to make it easy to find the matching part in the config file.
 \<br>
 ## 4.1 Loop layouts by timer
 ## 
 
-Download: [sample_layout_1.conf](raw-attachment_wiki_plugin_layout_sample_layout_1.conf.md)
+Download: [sample_layout_1.conf](raw-attachment_wiki_plugin_layout_sample_layout_1.conf)
 
 In this example a timer loops over 3 layouts. Every 5 second the next layout is activated. This automatic mode is indicated by a 'a' in the first row of the display.\<br>
 With the left and right arrow key the layouts can be switch manually ('a' switches to 'm'). This will interupt the automatic mode for one minute after the last of these keys was pressed.
@@ -235,10 +235,10 @@ With the left and right arrow key the layouts can be switch manually ('a' switch
 ## 4.2 Simple menu control
 ## 
 
-Download: [sample_layout_2.conf](raw-attachment_wiki_plugin_layout_sample_layout_2.conf.md)
+Download: [sample_layout_2.conf](raw-attachment_wiki_plugin_layout_sample_layout_2.conf)
 
-The plugin can be used to create simple menus by using [actions](#actions.md) to achieve variable button functions.\<br>
-This works well if there are no restrictions regarding where to place the buttons. Menus based on item selection, confirm and arrow buttons can be implemented with the [Menu plugin](plugin_menu.md).
+The plugin can be used to create simple menus by using [actions](#actions) to achieve variable button functions.\<br>
+This works well if there are no restrictions regarding where to place the buttons. Menus based on item selection, confirm and arrow buttons can be implemented with the [Menu plugin](plugin_menu).
 
 ```
     ┌────────────────────┐
@@ -266,4 +266,4 @@ The linked sample looks like the first design. The keyboard keys are used the fo
 ## 4.3 Simple timer
 ## 
 
-See: [Example plugin Run](plugin_run#a4.Example.md)
+See: [Example plugin Run](plugin_run#a4.Example)

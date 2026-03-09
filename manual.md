@@ -43,12 +43,12 @@ If you experience problems with lcd4linux, always start it with *lcd4linux -Fvv*
 
 # SUPPORTED DISPLAYS
 
-See the [Displays page](Displays.md) for information on supported displays and their configuration.
+See the [Displays page](Displays) for information on supported displays and their configuration.
 
 ---
 
 # CONFIGURATION
 
-See the [Configuration page](lcd4linux_conf.md) for information on lcd4linux.conf.
+See the [Configuration page](lcd4linux_conf) for information on lcd4linux.conf.
 
 ---

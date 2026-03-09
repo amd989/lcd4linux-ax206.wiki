@@ -15,7 +15,7 @@ Display <name> {
 
 | Driver | 'SamsungSPF' |
 | --- | --- |
-| Port | one in [spf-85h, spf-107h](spf-75h,.md) |
+| Port | one in [spf-85h, spf-107h](spf-75h,) |
 | Font | Normally: '6x8'; With scaletext patch are bigger fonts available. |
 | Update | Display update interval im ms |
 

@@ -1,12 +1,12 @@
 # Layout and Widgets
 
-- **[Text Widget](widget_text.md)**
-- **[Bar Widget](widget_bar.md)**
-- **[Icon Widget](widget_icon.md)**
-- **[Image Widget](widget_image.md)**
-- **[Timer Widget](widget_timer.md)**
-- **[GPO Widget](widget_gpo.md)** (General Purpose *Inputs* and Outputs)
-- **[Keypad Widget](widget_keypad.md)**
+- **[Text Widget](widget_text)**
+- **[Bar Widget](widget_bar)**
+- **[Icon Widget](widget_icon)**
+- **[Image Widget](widget_image)**
+- **[Timer Widget](widget_timer)**
+- **[GPO Widget](widget_gpo)** (General Purpose *Inputs* and Outputs)
+- **[Keypad Widget](widget_keypad)**
 
 ---
 
@@ -73,7 +73,7 @@ Note that you can have as much layout sections as you like, but you have to sele
 
 # Layers
 
-LCD4Linux supports *Layers*. At the moment there are three of them, but this number may increase. Layers can be used to produce overlapping widgets. This is most useful with the [image widget](widget_image.md), which is available on graphic displays only. As all widgets may have a individual RGBA color, you can use alpha-blending over all layers.
+LCD4Linux supports *Layers*. At the moment there are three of them, but this number may increase. Layers can be used to produce overlapping widgets. This is most useful with the [image widget](widget_image), which is available on graphic displays only. As all widgets may have a individual RGBA color, you can use alpha-blending over all layers.
 
 If you don't use Layers in the Layout section, the *default* Layer **1** is used. Layer 0 is the top layer, this means a opaque widget on Layer 0 will cover all other widgets.
 

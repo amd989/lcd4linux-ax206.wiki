@@ -13,7 +13,7 @@ HD44780: could not initialize parallel port!
 HD44780: start display failed!
 ```
 
-then you did not read the documentation, because [there](HD44780.md) it reads:
+then you did not read the documentation, because [there](HD44780) it reads:
 
 *Note that you have to use parport devices (usually /dev/parports/* or /dev/parport* with major number 99), the printer devices (/dev/printers/* or /dev/lp* with major number 6) do NOT work! *
 

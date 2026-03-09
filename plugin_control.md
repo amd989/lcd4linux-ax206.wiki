@@ -18,7 +18,7 @@ The Plugin Control makes it possible to use inputs (buttons, FIFOs, ...) and out
 ## 2.1. Basic structure
 ## 
 
-The structure in the config-file looks like this example which configures a usb mouse controller to navigate within a [menu](plugin_menu.md):
+The structure in the config-file looks like this example which configures a usb mouse controller to navigate within a [menu](plugin_menu):
 
 ```
 Plugin Control {
@@ -81,10 +81,10 @@ Plugin Control {
 | --- | --- |
 
 **Subsections**
-| **Controllers** | see [Subsection Controller](#controller.md), at least 1 controller has to be set |
+| **Controllers** | see [Subsection Controller](#controller), at least 1 controller has to be set |
 | --- | --- | --- |
 
-## [:======#controller](======#controller.md)2.3. Subsection Controller
+## [:======#controller](======#controller)2.3. Subsection Controller
 
 For each controller with a *prog* attribute the main process will be forked and the child will be replaced (exec) by the executable. So the controller process will run in parallel to LCD4linux. (All of these processes will be terminated when LCD4Linux is closed.)
 
@@ -110,10 +110,10 @@ The function *control::send(...)* can be used to write bytes to the controllers 
 
 **Subsections**
 
-| **Keys** | Keys of Controller, index == byte value [:0..255](0..255.md), see [Subsection Key](#key.md) |
+| **Keys** | Keys of Controller, index == byte value [:0..255](0..255), see [Subsection Key](#key) |
 | --- | --- | --- |
 
-## [:======#key](======#key.md)2.4. Subsection Key
+## [:======#key](======#key)2.4. Subsection Key
 
 **Parameters:**
 
@@ -123,7 +123,7 @@ The function *control::send(...)* can be used to write bytes to the controllers 
 | * *optional* |
 
 \<br>
-# [:======#functions](======#functions.md)3. Functions
+# [:======#functions](======#functions)3. Functions
 \<br>
 All functions return -1 on error (e.g. plugin not active, wrong config, wrong indexes, name not found).
 \<br>
@@ -132,8 +132,8 @@ All functions return -1 on error (e.g. plugin not active, wrong config, wrong in
 | --- | --- | --- |
 | **control::send(** *ctrl*, val* **)** | 2 | Send a byte with value *val* to external process linked to controller *ctrl* |
 | **control::key(** *ctrl*, key** **)** | 2 | Simulates the receiving of a byte with value = key index from the controller *ctrl* |
-| **control::byte(** *ctrl*, [:val](val.md)* **)** | 1-2 | Get last received byte or simulate byte with value *val* |
-| **control::active(** *ctrl*, [:val](val.md)* **)** | 1-2 | Get or set active state of controller *ctrl*. not active == 0 |
+| **control::byte(** *ctrl*, [:val](val)* **)** | 1-2 | Get last received byte or simulate byte with value *val* |
+| **control::active(** *ctrl*, [:val](val)* **)** | 1-2 | Get or set active state of controller *ctrl*. not active == 0 |
 | **control::running(** *ctrl** **)** | 1 | returns 0 if external process isn't running |
 || * Controllers and keys may be referenced by name or index. e.g. control::active(1) == control::active('usbmouse') |
 
@@ -145,29 +145,29 @@ Controller programs can be written in any programming language. Scripts can be u
 ## 4.1. ctrl_usbmouse
 ## 
 
-The program [ctrl_usbmouse](plugin_control_ctrl_usbmouse.md) (written in C) identifies a USB mouse (may be a second one) by its id, detaches it from the kernel (=> mouse won't effect other processes) and write its button and mouse wheel events.
+The program [ctrl_usbmouse](plugin_control_ctrl_usbmouse) (written in C) identifies a USB mouse (may be a second one) by its id, detaches it from the kernel (=> mouse won't effect other processes) and write its button and mouse wheel events.
 
 It may be used for a first testing of the plugin (since a USB mouse will often be available) or mods by soldering own buttons on the board of a disassembled mouse.
 
 ## 4.2. ctrl_serial
 ## 
 
-The program [ctrl_serial](plugin_control_ctrl_serial.md) (written in C) writes the state of buttons soldered to a serial port to stdout and switches LEDs depending on bytes read from stdin.
+The program [ctrl_serial](plugin_control_ctrl_serial) (written in C) writes the state of buttons soldered to a serial port to stdout and switches LEDs depending on bytes read from stdin.
 
 ## 4.3. ctrl_fifo
 ## 
 
-The program [ctrl_fifo](plugin_control_ctrl_fifo.md) (written in C) reads bytes form a FIFO and writes these bytes to stdout. This may be used to control LCD4Linux from several external scripts.
+The program [ctrl_fifo](plugin_control_ctrl_fifo) (written in C) reads bytes form a FIFO and writes these bytes to stdout. This may be used to control LCD4Linux from several external scripts.
 
 \<br>
 # 5. Examples
 \<br>
 ## 5.1. Simple Controller Test
 
-Download: [sample_control.2.conf](raw-attachment_wiki_plugin_control_sample_control.2.conf.md)
-[:BR](BR.md)[:BR](BR.md)
+Download: [sample_control.2.conf](raw-attachment_wiki_plugin_control_sample_control.2.conf)
+[:BR](BR)[:BR](BR)
 This example is written for the Curses driver. So no real LCD is needed for testing.
-Use [option -f](Manual#USAGE.md) to activate these configuration files.
+Use [option -f](Manual#USAGE) to activate these configuration files.
 
 It allows to test the controllers mentioned in chapter 4.
 
@@ -184,5 +184,5 @@ The *prog* attribute of controllers that shouldn't be used should be commented o
 \<br>
 ## 5.2. Menu Control
 
-The [example config of the Menu plugin](plugin_menu#a4.Example.md) contains a preconfigured *Plugin Control* section.
+The [example config of the Menu plugin](plugin_menu#a4.Example) contains a preconfigured *Plugin Control* section.
 This can be configured and activated to test a simple menu control with or without a keyboard.

@@ -1,0 +1,35 @@
+This Driver supports the internal LCD of a Allnet FW8888 Firewall Appliance.
+
+===== Display Section =====
+
+<code>
+Display <name> {
+    Driver       'FW8888'
+    Port         '<string>'
+    Speed        '<string>'
+}
+</code>
+
+
+----
+
+===== Parameters =====
+
+|Driver|'FW8888'|
+|Port|'/dev/ttyS1'|
+|Speed|'9600'|
+
+----
+
+===== Examples =====
+
+<code>
+Display FW8888 {
+   Driver 'FW8888'
+   Port '/dev/ttyS1'
+   Speed '9600'
+}
+</code>
+
+
+

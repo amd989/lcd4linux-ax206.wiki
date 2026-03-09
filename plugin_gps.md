@@ -164,4 +164,4 @@ plugin_gps.c: [[:GPS]] debug: backBuffer: <
 >
 ```
 
-check the line "plugin_gps.c: [:GPS](GPS.md) debug: OK:000/Er:000/In:000" as this line will print out all the received nmea packets.
+check the line "plugin_gps.c: [:GPS](GPS) debug: OK:000/Er:000/In:000" as this line will print out all the received nmea packets.

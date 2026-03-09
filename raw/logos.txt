@@ -1,0 +1,44 @@
+====== Logos ======
+
+If you want to mention lcd4linux on your web page, you could use one of these images:
+
+{{:logo10.png}} width="59" height="14"
+
+{{:logo20.png}} width="112" height="22"
+
+{{:logo30.png}} width="169" height="34"
+
+{{:logo31.png}} width="221" height="41"
+
+{{:vfdlogo31.png}} width="221" height="41" VFD-style (thanks to Bill Paxton)
+
+{{:logo40.png}} width="222" height="42"
+
+{{:logo41.png}} width="274" height="49"
+
+{{:logo50.png}} width="275" height="50"
+
+{{:logo51.png}} width="327" height="57"
+
+{{:logo52.png}} width="379" height="64"
+
+{{:logo60.png}} width="328" height="58"
+
+{{:logo61.png}} width="380" height="65"
+
+{{:logo62.png}} width="432" height="72"
+
+{{:logo70.png}} width="381" height="66"
+
+{{:logo71.png}} width="433" height="73"
+
+{{:logo72.png}} width="485" height="80"
+
+{{:logo80.png}} width="434" height="74"
+
+{{:logo81.png}} width="486" height="81"
+
+{{:logo82.png}} width="538" height="88"
+
+----
+

@@ -30,8 +30,8 @@ Widget 'name' {
 | **precision** | (maximum) number of decimal places |
 | **align** | either of 'L' (left, the default), 'C' (center), 'R' (right), 'M' (marquee), 'A' (automatic marquee), 'PL' (pingpong scrolling, short strings are left-aligned), 'PC' (pingpong scrolling, short strings are centered) or 'PR' (pingpong scrolling, short strings are right-aligned) |
 | **style** | text style, 'bold' for bold text, everything else is normal text (graphic displays only) |
-| **foreground** | color of active pixels (RRGGBBAA or RRGGBB), default is opaque black '000000ff' (see [:colors](colors.md) for details) |
-| **background** | color of inactive pixels (RRGGBBAA or RRGGBB), default is transparent 'ffffff00' (see [:colors](colors.md) for details) |
+| **foreground** | color of active pixels (RRGGBBAA or RRGGBB), default is opaque black '000000ff' (see [:colors](colors) for details) |
+| **background** | color of inactive pixels (RRGGBBAA or RRGGBB), default is transparent 'ffffff00' (see [:colors](colors) for details) |
 | **speed** | marquee scroller interval (msec), default 500msec |
 | **update** | update interval (msec), default: 1000 msec (1 sec), 0 (zero) means never (for static text) |
 

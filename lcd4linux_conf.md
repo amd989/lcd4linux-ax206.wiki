@@ -11,7 +11,7 @@ A parameter looks like this:
 name value
 ```
 
-**BIG FAT WARNING**: Every *value* from the config file is treated as an *expression*, and therefore will be *[evaluated](Evaluator.md)*. This means that normally you have to enclose a value in single quotes so that it evaluates to a string!
+**BIG FAT WARNING**: Every *value* from the config file is treated as an *expression*, and therefore will be *[evaluated](Evaluator)*. This means that normally you have to enclose a value in single quotes so that it evaluates to a string!
 
 Some examples:
 ```
@@ -102,10 +102,10 @@ You define two display sections with different names, and afterwards select one 
 
 some sections have a special meaning:
 
-**[Display](Displays.md)**: Display-specific configuration, depends on the display and driver used.\<br>
-**[Plugin](Plugins.md)**: Configuration for specific plugins (rarely used)\<br>
-**[Widget](Layout.md)**: Definition of Widgets \<br>
-**[Layout](Layout.md)**: How and where widgets are placed on the display\<br>
+**[Display](Displays)**: Display-specific configuration, depends on the display and driver used.\<br>
+**[Plugin](Plugins)**: Configuration for specific plugins (rarely used)\<br>
+**[Widget](Layout)**: Definition of Widgets \<br>
+**[Layout](Layout)**: How and where widgets are placed on the display\<br>
 **Variables**: Definition of variables\<br>
 
 ---
@@ -151,9 +151,9 @@ Display 'HD44780-20x2'
 Layout  'Default'
 ```
 
-There is at least one *[Display](Displays.md)* section, which describes and configures your display.\<br>
-You have some *[Widget](Layout.md)* sections, which define what and how data is displayed.\<br>
-Widgets are placed on the display in the *[Layout](Layout.md)* section.\<br>
+There is at least one *[Display](Displays)* section, which describes and configures your display.\<br>
+You have some *[Widget](Layout)* sections, which define what and how data is displayed.\<br>
+Widgets are placed on the display in the *[Layout](Layout)* section.\<br>
 
 ---
 

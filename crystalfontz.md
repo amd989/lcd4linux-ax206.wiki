@@ -138,6 +138,6 @@ The driver provides the following functions (depends on the display model):
 
 ## Keypad
 
-As of Feb. 2006 CVS, [keypad](widget_keypad.md) on the 635 is supported.
+As of Feb. 2006 CVS, [keypad](widget_keypad) on the 635 is supported.
 
 ---

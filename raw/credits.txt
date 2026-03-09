@@ -1,0 +1,92 @@
+====== Credits ======
+
+----
+
+===== Development Team =====
+
+  * [[http://home.pages.at/reinelt|Michael Reinelt]]: Project leader
+  * Herbert Rosmanith: [[:Crystalfontz|Crystalfontz driver]], [[:X11|X11 driver]]
+  * Leo Tötsch: WWW driver, some clients
+  * Luis F. Correia: uClibc compatibility, PID file handling, [[:HD44780|HD44780]] I2C driver
+  * Martin Hejl: [[:HD44780|HD44780]] enhancements, code optimizing
+  * Nico Wallmeier: [[:plugin_imon|imond:telmond]] data processing
+  * Patrick Schemitz: liblcd4linux, python bindings
+  * Andy Baxter: [[:MilfordInstruments|Milford Instruments]] driver
+  * Thomas Siedentopf: SuSE RPM packages
+  * Xavier Vello: [[:plugin_wireless|WIFI support]], [[:plugin_i2c_sensors|I2C sensors]], Debian packages
+  * Markus Keil: [[:plugin_xmms|XMMS Plugin]]
+  * Norbert Tretkowski: Debian package maintainer
+  * Samuel Mimram: Debian package maintainer
+  * Luk Claes: Debian package co-maintainer
+  * Javier Garcia: [[:plugin_mysql|MySQL]] plugin
+  * Roman Jozsef: [[:RouterBoard|RouterBoard]] driver
+  * Paul Kamphuis: [[:HD44780|HD44780 I2C]] driver
+  * geronet: [[:HD44780|HD44780]] multiple display support
+  * Julien Aube: [[:SimpleLCD|SimpleLCD]] driver, [[:Noritake|Noritake]] driver
+  * Dan Fritz: [[:plugin_python|Python]] plugin
+  * Theo Schneider: [[:LUI|LUI]] driver
+  * [[http://www.harbaum.org/till|Till Harbaum]]: [[LCD2USB|LCD2USB]] driver 
+  * [[http://home.pages.at/dbruder|Daniela Bruder]]: Web Design, translation, catering :-)
+  * Nicu Pavel: [[:picoLCD|picoLCD driver]]
+  * Michael Vogt: plugin_mpd, plugin_gps, plugin_fifo, OpenWRT Package maintainer
+  * [[http://www.mzuther.de/|Martin Zuther]]: timer optimizations and timer grouping
+
+----
+
+===== Donations =====
+
+  * Gipsy endowed lots of different displays!
+  * Stephan Trautvetter from [[http://www.trefon.de|TREFON electronic]] donated one of their cool [[TREFON|USB-LCD's]].
+  * Mr. Ringhofer from [[http://www.kosme.at|Kosme]] gave me a bag of old mobile phones!
+  * Karin from [[http://www.fill.co.at|Fill]] donated half a dozen of old Siemens Gigaset telephones with a small but cute display, and lots of old mobile phones!
+  * Ronald Wimmer donated a [[:WincorNixdorf|WincorNixdorf BA63]] display.
+  * [[http://www.open.ch/|Open systems ag]] from switzerland donated a [[http://www.nexcom.com.tw/|Nexcom 1045L]] blade server equipped with a small display!
+  * [[http://www.bwct.de/|BWCT]] sent me one of their new [[http://www.bwct.de/lcd.html|USB to HD44780]] Interfaces for free!
+  * [[http://www.bue.de/|Beckmann+Egle]] donated a complete [[http://www.bue.de/produkte-und-dienstleistungen/ct.html|CompactTerminal]] set, including a 20x4 Display, a I/O module, a keyboard module, and a LAN module!
+  * Andrew Ip from [[http://www.cwlinux.com/|Cwlinux]] sent one of their great displays for free!
+  * Robin from [[http://www.usblcd.de/|Adams IT Services]] sent me one of his USBLCD interfaces.
+  * Henry Jakl from [[http://www.matrixorbital.com/|MatrixOrbital]] donated two real cool USB displays!
+  * Brent A. Crosby from [[http://www.crystalfontz.com/|Crystalfontz]] sent me three of their great displays for free!
+  * Udo Altmann donated LOTS of displays ([[:HD44780|HD44780]], [[:M50530|M50530]], ...)
+  * Carsten Nau sent a REAL BIG graphical display based on the [[:T6963|T6963]] controller.
+  * Ole Dreessen sent me some small and cute displays.
+  * Thomas Heinrich donated a very beautiful 240x64 pixel display based on the [[:T6963|T6963]].
+  * OB Conseil donated a [[:Noritake|Noritake GU-311]]
+  * [[http://www.mini-box.com|Mini-Box.com]] donated two of their new picoLCD displays!
+  * Kai Richter donated a Powertip PG12864-J display
+
+Thanks to all of you, you made it possible that lcd4linux supports this wide variety of different displays!
+
+----
+
+===== Contributors =====
+
+  * Michael Mueller: support for [[:BeckmannEgle|Beckmann+Egle]] driver
+  * Michael Renzmann: testing various displays with [[:HD44780|HD44780]] driver
+  * Thomas Skyt Jessen: support and tests for the [[:HD44780|HD44780]] driver
+  * J Robert Ray: support for [[:PalmPilot|PalmOrb]] driver
+  * Axel Ehnert: first version of the [[:plugin_pop3|email counter]], [[:plugin_seti|seti@home]] support
+  * Carsten Nau: [[:HD44780|HD44780]] GPO support & documentation, ISDN online support
+  * Helmut A. Bender: [[:T6963|Toshiba T6963]] support
+  * Robin Adams: [[:USBLCD|USBLCD]] driver
+  * Andrew Ip: [[:CwLinux|CwLinux]] driver
+  * Petri Damsten: [[:plugin_i2c_sensors|sensors]] factor and offset patch
+  * James Van't Slot: [[:Crystalfontz|Crystalfontz]] testing
+  * Jesse Brook Kovach: [[:HD44780|HD44780]] dual-controller support
+  * Ole Dreessen: [[:HD44780|HD44780]] improved timings
+  * Maciej Witkowiak: [[:HD44780|HD44780]] 16x1 display support
+  * Ronald Landheer-Cieslak: autoconf/automake/libtool support
+  * Lars Kempe: 'Fixed' Rows which do not scroll
+  * Luk Claes: debian packaging support
+  * Wolfgang Astleitner: [[:serdisplib|serdisplib]] maintainer
+  * Stefan Gmeiner: [[:EA232Graphic|ES232Graphic]] driver
+  * Christian Brueggemann: [[http://extern.fli4l.de/fli4l_opt-db3/search.pl?pid=454|OPT_LCD4Linux]]
+  * Sven Killig: [[:D4D]] driver
+  * Abbas Kosan: [[:MatrixOrbitalGX|MatrixOrbitalGX series]] driver, [[:plugin_mpris_dbus|MPRIS plugin]]
+
+[[http://www.trisoft.at|trisoft informationsmanagement gmbh]] the company I work for and they allow me to spend some of my work hours on lcd4linux
+
+Last but not least: [[http://www.bulix.org|Sam]]: wiki hosting, webspace, cpu time, storage, beer!
+
+----
+

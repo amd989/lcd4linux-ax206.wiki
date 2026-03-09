@@ -127,7 +127,7 @@ Damit wird ein Verzeichnis "lcd4linux" angelegt, das die aktuelle Version aus de
 **KONFIGURATION**
 
 Die Konfiguration von LCD4Linux erfolgt in der Datei **/etc/lcd4linux.conf**.\<br>
-Hat man von den Sourcen installiert, kopiert man am  besten die [lcd4linux.conf.sample](Sample_09.md) aus dem Source-Verzeichnis nach /etc/lcd4linux.conf und passt diese an das betreffende Display an (es muss zumindest das Display, die Größe und der Port angegeben werden).
+Hat man von den Sourcen installiert, kopiert man am  besten die [lcd4linux.conf.sample](Sample_09) aus dem Source-Verzeichnis nach /etc/lcd4linux.conf und passt diese an das betreffende Display an (es muss zumindest das Display, die Größe und der Port angegeben werden).
 
 Aus Sicherheitsgründen darf die Datei lcd4linux.conf nur die Rechte des LCD4Linux-Benutzers haben, denn die Konfiguration könnte Benutzernamen/Passwörter für Mailaccounts beinhalten. Die Gruppe oder Andere dürfen nicht lesen und schreiben, sonst verweigert LCD4Linux den Dienst! \<br>
 Wenn das Programm als root gestartet wird, müssen die Rechte also folgendermaßen gesetzt sein:
@@ -160,7 +160,7 @@ Die Row-Zeilen definieren, welche Informationen auf dem Display angezeigt werden
 
 Im obigen Beispiel werden in der ersten Zeile der Name und die Version des Betriebssystems angezeigt, in der zweiten Zeile Informationen zu Prozessor und Hauptspeicher, in der dritten Zeile die CPU-Auslastung und in der vierten Zeile der Last-Durchschnitt.
 
-Alle Konfigurationsoptionen sind im [LCD4Linux-Manual](Manual_09_de.md) genau dokumentiert. Des weiteren sind in der Datei [lcd4linux.conf.sample](Sample_09.md) schon einige Beispielkonfigurationen (auskommentiert) enthalten.
+Alle Konfigurationsoptionen sind im [LCD4Linux-Manual](Manual_09_de) genau dokumentiert. Des weiteren sind in der Datei [lcd4linux.conf.sample](Sample_09) schon einige Beispielkonfigurationen (auskommentiert) enthalten.
 
 ---
 
@@ -174,7 +174,7 @@ Hat man das rpm-Paket unter Suse installiert, kann man das Programm anschliessen
 
 **LCD4Linux-Optionen:**
 
-lcd4linux [key=val](-c.md) [:-F](-F.md) [config-file](-f.md) [output](-o.md) [:-q](-q.md) [:-v](-v.md)
+lcd4linux [key=val](-c) [:-F](-F) [config-file](-f) [output](-o) [:-q](-q) [:-v](-v)
 
 ```
 '-c key=val'	   Einträge der Konfigurationsdatei überschreiben (Schlüssel und Wert angeben)

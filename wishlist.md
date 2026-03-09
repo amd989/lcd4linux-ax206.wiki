@@ -160,7 +160,7 @@ Also, acting as a D-Bus Server would make sense (but would be more work to imple
 
 Driver for the Hitachi HD61830 chip
 
-DataSheet [[http://pdf1.alldatasheet.com/datasheet-pdf/view/80248/HITACHI/HD61830A00H.html]([http___pdf1.alldatasheet.com_datasheet-pdf_view_80248_HITACHI_HD61830A00H.html.md)]
+DataSheet [[http://pdf1.alldatasheet.com/datasheet-pdf/view/80248/HITACHI/HD61830A00H.html]([http___pdf1.alldatasheet.com_datasheet-pdf_view_80248_HITACHI_HD61830A00H.html)]
 
 ## Sony PSOne lcd/ any small vga powered lcd
 We need a driver for the powering of graphical lcd that are run by graphic cards via dvi or vga! pinouts here for vga: http://starfox.ucc.asn.au/carcomp/serio_lcd.htm

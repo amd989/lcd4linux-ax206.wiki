@@ -37,7 +37,7 @@ Started in the background (the default), lcd4linux uses your syslog daemon for l
 
 # SUPPORTED DISPLAYS
 
-See the [Displays page](Displays.md) for information on supported displays and their configuration.
+See the [Displays page](Displays) for information on supported displays and their configuration.
 
 ---
 
@@ -79,7 +79,7 @@ The configuration file contains information for different modules of lcd4linux:
 ## Data-specific options:
 
  **overload**: load average threshold and bar scaling. The %L token (see below) displays a '!' instead of a blank if the current load average exceeds  this value. Load bars are scaled by this value (load=overload gives 100%)\<br>
- **battwarning**: [be documented](to.md) (Default: 10)\<br>
+ **battwarning**: [be documented](to) (Default: 10)\<br>
  **SetiDir**: directory where seti@home stores its data files\<br>
  **Wifi.interface**: interface used for data collection (default: "wlan0") \<br>
 
@@ -89,7 +89,7 @@ The configuration file contains information for different modules of lcd4linux:
  **sensor1_min**: temperature where the corresponding bar starts \<br>
  **sensor1_max**: temperature where bar ends \<br>
  **sensor1_factor**, **sensor1_offset**: formula to calculate real temperature: *display_value=raw_value*factor+offset* (lookup the values in your sensors.conf!) \<br>
- **sensor[:2..9](2..9.md)_min**, **_max**, **_factor, _offset**: entries for the 2nd to 9th temperature sensor \<br>
+ **sensor[:2..9](2..9)_min**, **_max**, **_factor, _offset**: entries for the 2nd to 9th temperature sensor \<br>
 
 ##### Plugins:
 
@@ -103,9 +103,9 @@ The configuration file contains information for different modules of lcd4linux:
 ## Mail/News:
 
  **Mailbox1**: The option string may be a plain mbox file or a pop3/imap4/nntp server string with the following format: \<br>
-  *pop3:[:user[:pass](user[_pass.md)@]machine[::port](port.md)* \<br>
-  *imap4:[:user[:pass](user[_pass.md)@]machine[::port](port.md)[::dir](dir.md)* \<br>
-  *nntp:[:user[:pass](user[_pass.md)@]machine[::port](port.md)[::dir](dir.md)* \<br>
+  *pop3:[:user[:pass](user[_pass)@]machine[::port](port)* \<br>
+  *imap4:[:user[:pass](user[_pass)@]machine[::port](port)[::dir](dir)* \<br>
+  *nntp:[:user[:pass](user[_pass)@]machine[::port](port)[::dir](dir)* \<br>
   Port defaults to 110 and 143 respectively. \<br>
   If /dir is not given, INBOX is assumed. \<br>
   If dir is given for nntp: it should be a valid group name with '.' separating items \<br>
@@ -120,12 +120,12 @@ The configuration file contains information for different modules of lcd4linux:
 
  **Display**: the name of a display driver\<br>
  every driver has its own configuration options (e.g. 'Port', 'Speed', ...)\<br>
- See the [Displays page](Displays.md) for information on supported displays and their configuration.
+ See the [Displays page](Displays) for information on supported displays and their configuration.
 
 ## Display options:
 
  **row1**: Text to display in row 1 \<br>
- **row[:2..max](2..max.md)**: Text to display in other rows \<br>
+ **row[:2..max](2..max)**: Text to display in other rows \<br>
 
  The text to be displayed can contain specific directives, which will be replaced by the appropriate values, or will create bars or icons:
 
@@ -135,7 +135,7 @@ The configuration file contains information for different modules of lcd4linux:
  **%$** will write a '$' \<br>
  **%&** will write a '&' \<br>
 
- **$<direction><length><token>[:+<token>](+<token>.md)** will create a bar with the specified direction and length (in characters) with the value of token. \<br>
+ **$<direction><length><token>[:+<token>](+<token>)** will create a bar with the specified direction and length (in characters) with the value of token. \<br>
  If the driver supports dual bars, you can specify the second value with '+token'. \<br>
  direction can be 'l' (left), 'r' (right), 'u' (up) or 'd'(down). \<br>
  If you specify the direction in upper case, a logarithmic bar will be created. \<br>
@@ -205,7 +205,7 @@ The configuration file contains information for different modules of lcd4linux:
 
  **GPOs**: number of outputs to use \<br>
  **GPO1**: Token to use for GPO !#1. The token should return a numeric value, if this value is greater then zero, the output will be enabled, otherwise disabled \<br>
- **GPO[:2..max](2..max.md)**: Token to be used for other GPO's \<br>
+ **GPO[:2..max](2..max)**: Token to be used for other GPO's \<br>
 
 ## Tokens:
 
@@ -260,6 +260,6 @@ The configuration file contains information for different modules of lcd4linux:
  **u*** mails in mailbox 1-9, unseen mail \<br>
  **x*** output of command 1-9 \<br>
 
- Please have a look at [lcd4linux.conf.sample](Sample_09.md), where you can find examples of all options and their usage.
+ Please have a look at [lcd4linux.conf.sample](Sample_09), where you can find examples of all options and their usage.
 
 ---

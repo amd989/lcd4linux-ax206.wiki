@@ -11,11 +11,11 @@ This program is not part of the current lcd4linux. This wiki entry was created f
 
 ![](images//raw-attachment/wiki/FutabaVFD/FutabaVFD_Menu_Serial.png)
 \<br>
-ctrl_serial (on the right, 2 LED, 4 Buttons), [Futaba VFD](FutabaVFD.md), [Plugin Menu](plugin_menu.md)
+ctrl_serial (on the right, 2 LED, 4 Buttons), [Futaba VFD](FutabaVFD), [Plugin Menu](plugin_menu)
 \<br>\<br>
 # 1. Description
 
-[This external program](https://github.com/c-max/ctrl/archive/master.zip) is a Controller to interact with the [Control plugin](plugin_control.md).
+[This external program](https://github.com/c-max/ctrl/archive/master.zip) is a Controller to interact with the [Control plugin](plugin_control).
 
 It writes the state of buttons soldered to a serial port to stdout and switches LEDs depending on bytes read from stdin.
 
@@ -69,7 +69,7 @@ The state if the LEDs can be modified by typing two number keys followed by the 
 
 # 4. Configuration
 
-The structure in the config-file looks like this example which configures a usb mouse controller to navigate within a [menu](plugin_menu.md):
+The structure in the config-file looks like this example which configures a usb mouse controller to navigate within a [menu](plugin_menu):
 
 ```
 Plugin Control {
@@ -101,7 +101,7 @@ Edit *prog* path and *arg2*!
 ## 5.1. LEDs and stdin
 ## 
 
-This controller sets the states of the 2 LEDs depending on the bytes it reads from its stdin. Use [control::send(...)](plugin_control.md) to send bytes to the controller.
+This controller sets the states of the 2 LEDs depending on the bytes it reads from its stdin. Use [control::send(...)](plugin_control) to send bytes to the controller.
 
 The units of the byte value will set the state of LED0, the tens will set LED1. The hundreds are ignored.
 
@@ -140,4 +140,4 @@ To debounce buttons a button state must be constant for some polling loops to ge
 | -t | Testmode |
 | -d <delay> | Interval between 2 polling loops in milliseconds, default: 10 | ; |
 | -b <number> | number of polling loops a button state has to be consant to be regarded. default: 4 |
-| -![:2-8](2-8.md) <number> | number of loops a LED in blink mode 2-8 keeps in constant state, defaults: -2 100 ... -8 5 (geometric sequence) |
+| -![:2-8](2-8) <number> | number of loops a LED in blink mode 2-8 keeps in constant state, defaults: -2 100 ... -8 5 (geometric sequence) |

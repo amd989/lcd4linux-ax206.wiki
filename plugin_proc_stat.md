@@ -66,7 +66,7 @@ Valid keys are:
 
 The 'delay' value specifies a period of time (in milliseconds) for a delta computation. If you use a delta of 0 (zero), you get the absolute values (same as in /proc/diskstats). For delay values > 0 you get the delta value in 1/sec unit. Using a delta value of 500 msec seems to be a good choice.
 
-**Kernel 2.6**: With Kernel 2.6, the 'disk_io' lines disappeared from /proc/stat, and therefore you'll get no results with this plugin. Use the [diskstats-plugin](plugin_diskstats.md) instead!
+**Kernel 2.6**: With Kernel 2.6, the 'disk_io' lines disappeared from /proc/stat, and therefore you'll get no results with this plugin. Use the [diskstats-plugin](plugin_diskstats) instead!
 
 ---
 

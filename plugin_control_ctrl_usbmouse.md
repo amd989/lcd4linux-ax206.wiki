@@ -10,7 +10,7 @@ This program is not part of the current lcd4linux. This wiki entry was created f
 \<br>
 # 1. Description
 
-[This external program](https://github.com/c-max/ctrl/archive/master.zip) is a Controller to interact with the [Control plugin](plugin_control.md). It identifies a USB mouse (may be a second one) by its id, detaches it from the kernel (=> mouse won't effect other processes) and write its button and mouse wheel events to stdout.
+[This external program](https://github.com/c-max/ctrl/archive/master.zip) is a Controller to interact with the [Control plugin](plugin_control). It identifies a USB mouse (may be a second one) by its id, detaches it from the kernel (=> mouse won't effect other processes) and write its button and mouse wheel events to stdout.
 
 It may be used for a first testing of the Control plugin (since a USB mouse will often be available) or mods by soldering own buttons on the board of a disassembled mouse.
 
@@ -57,7 +57,7 @@ Use option -h to get more infos.
 
 # 4. Configuration
 
-The structure in the config-file looks like this example which configures a usb mouse controller to navigate within a [menu](plugin_menu.md):
+The structure in the config-file looks like this example which configures a usb mouse controller to navigate within a [menu](plugin_menu):
 
 ```
 Plugin Control {

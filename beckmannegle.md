@@ -10,7 +10,7 @@ With LCD4Linux-0.10, the new [CompactTerminals](http://www.bue.de/produkte-und-d
 
 These controllers provide a lot of additional features, and my be extended with various modules: (from left to right: key module, I/O module, LAN module)
 
-![](images/[Image(xm-io.jpg)]([Image(xm-io.jpg).md)] [[Image(xm-net-a.jpg)
+![](images/[Image(xm-io.jpg)]([Image(xm-io.jpg))] [[Image(xm-net-a.jpg)
 
 ---
 

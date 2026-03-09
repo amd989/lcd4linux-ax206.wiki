@@ -41,9 +41,9 @@ Display <name> {
 | **Backlight** | initial backlight state, 0 (off) or 1 (on) |
 | **Reverse** | initial display inversion, 0 (normal) or 1 (inverted) |
 | **Rotate** | initial display rotation, 0 (0 normal) to 3 (270 degree) |
-| **Foreground** | color of active pixels (RRGGBBAA or RRGGBB), default is opaque black '000000ff' (see [:colors](colors.md) for details) |
-| **Background** | color of inactive pixels (RRGGBBAA or RRGGBB), default is transparent 'ffffff00' (see [:colors](colors.md) for details) |
-| **Basecolor** | color of virtual backlight (RRGGBB), default is white 'ffffff' (see [:colors](colors.md) for details) |
+| **Foreground** | color of active pixels (RRGGBBAA or RRGGBB), default is opaque black '000000ff' (see [:colors](colors) for details) |
+| **Background** | color of inactive pixels (RRGGBBAA or RRGGBB), default is transparent 'ffffff00' (see [:colors](colors) for details) |
+| **Basecolor** | color of virtual backlight (RRGGBB), default is white 'ffffff' (see [:colors](colors) for details) |
 
 ---
 

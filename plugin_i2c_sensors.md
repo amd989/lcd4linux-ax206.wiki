@@ -14,8 +14,8 @@ This plugin is able to retreive informations from the I2C Sensors system, using 
 
 First, you should read /usr/src/linux/Documentation/i2c/sysfs-interface (on 2.6 kernels) or (lm_sensors official website ?) to learn more about lm_sensors and how it works.
 Your mainboard is full of sensors measuring temperatures, voltages, fan speed, and other. I2C Sensors modules get theses informations and make them available in :
-- /proc/sys/dev/sensors/[name](sensor.md) for the procfs interface (deprecated)
-- /sys/bus/i2c/devices/[bus identifier](i2c.md) for the sysfs interface
+- /proc/sys/dev/sensors/[name](sensor) for the procfs interface (deprecated)
+- /sys/bus/i2c/devices/[bus identifier](i2c) for the sysfs interface
 
 This plugin supplies a transparent interface for both methods so that the same configuration works in (mostly) all cases. In fact, available tokens correspond to single files via the sysfs interface. The procfs method emulates the sysfs files from the few available ones in /proc/sys/dev/sensors/...
 

@@ -5,7 +5,7 @@ LCD4Linux supports the serial cashier displays BA63 and BA66 made by [WincorNixd
 ![](images/BA63.jpg)
 ![](images/BA66.jpg)
 
-There are two drivers for these displays: The *WincorNixdorf* (recommended) and the [SimpleLCD](SimpleLCD.md) driver.
+There are two drivers for these displays: The *WincorNixdorf* (recommended) and the [SimpleLCD](SimpleLCD) driver.
 
 ---
 
