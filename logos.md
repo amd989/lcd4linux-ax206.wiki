@@ -4,6 +4,7 @@ If you want to mention lcd4linux on your web page, you could use one of these im
 
 <img src="images/logo10.png" alt="" width="59" height="14">
 
+
 <img src="images/logo20.png" alt="" width="112" height="22">
 
 <img src="images/logo30.png" alt="" width="169" height="34">
