@@ -7,7 +7,7 @@ LCD4Linux is a small program that grabs information from the kernel and some sub
 
 # Menu
 
-- **[News](news.md)** from the LCD4Linux developers
+- **[News](news)** from the LCD4Linux developers
 - **[Features](features.md)** of LCD4Linux : [deutsche Übersetzung](features_de.md)
 - **[Wish list](wishlist.md)** for upcoming development of LCD4Linux
 - **Developers corner:** [how to write a new driver](driver_howto.md) and [how to write a new plugin](plugin_howto.md)
