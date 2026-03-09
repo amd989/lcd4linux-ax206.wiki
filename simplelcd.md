@@ -6,7 +6,7 @@ It's very useful as a test program, to check if the serial port works, or for a
 custom microprocessor board.
 
 Additionally, it is able to generate a few VT100-compatible codes, to support the
-displays [WincorNixdorf](http://www.wincornixdorf.com) Serial Cashier Displays [BA63/BA66](WincorNixdorf.md).
+displays [WincorNixdorf](http://www.wincornixdorf.com) Serial Cashier Displays [BA63/BA66](WincorNixdorf).
 
 (See https://ssl.bulix.org/projects/lcd4linux/ticket/2).
 
