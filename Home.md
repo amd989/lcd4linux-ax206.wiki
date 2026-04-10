@@ -1,4 +1,4 @@
-# <img src="images/logo82.png" alt="" width="538" height="88">
+# ![](images/logo82.png)
 
 Welcome to the LCD4Linux project wiki.<br>
 LCD4Linux is a small program that grabs information from the kernel and some subsystems and displays it on an external *liquid crystal display*.
