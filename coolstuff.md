@@ -1,7 +1,3 @@
-LCD4Linux on my usb-display (https://item.taobao.com/item.htm?id=603906272753)
-
-![](images///lcd4linux.bulix.org/raw-attachment/wiki/CoolStuff/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20191003174633.jpg)
-
 # Cool Stuff: Sexy images of LCD4Linux in operation
 
 ---
