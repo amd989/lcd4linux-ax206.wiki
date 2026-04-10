@@ -85,50 +85,50 @@ LCD4Linux on my usb-display (https://item.taobao.com/item.htm?id=603906272753)
 
 ## LCD4linux on my Intel Atom router
 
-![](images///media.tumblr.com/tumblr_lscb9u9kWw1r0d71u.jpg)
-![](images///media.tumblr.com/tumblr_lscba3wABt1r0d71u.jpg)
+![](images/tumblr_lscb9u9kWw1r0d71u.jpg)
+![](images/tumblr_lscba3wABt1r0d71u.jpg)
 
 ---
 
 ## LCD4linux on IPCop firewalls
 
-LCD4Linux on "Silver-Cop" (HD44780, 40x2): http://www.ipcop-forum.de/galerie/setup.php
+LCD4Linux on "Silver-Cop" (HD44780, 40x2): https://web.archive.org/web/20071231065115/http://www.ipcop-forum.de/galerie/setup.php
 
-![](images///www.ipcop-forum.de/galerie/gfx/setup_1.jpg)
+![](images/setup_1.jpg)
 
-LCD4Linux on "IPCop Silent Silver" (CF634, 20x4): http://www.ipcop-forum.de/galerie/unix.php
+LCD4Linux on "IPCop Silent Silver" (CF634, 20x4): https://web.archive.org/web/20090401195915/http://www.ipcop-forum.de/galerie/unix.php
 
-![](images///www.ipcop-forum.de/galerie/gfx/unix_1.jpg)
+![](images/unix_1.jpg)
 
-LCD4Linux on "Betty" (HD44780, 20x4): http://www.ipcop-forum.de/galerie/gmf-00.php
+LCD4Linux on "Betty" (HD44780, 20x4): https://web.archive.org/web/20090401195718/http://www.ipcop-forum.de/galerie/gmf-00.php
 
-![](images///www.ipcop-forum.de/galerie/gfx/gmf-00_9.jpg)
+![](images/gmf-00_9.jpg)
 
-LCD4Linux on "Raqcop" (HD44780, 16x2): http://www.ipcop-forum.de/galerie/davesworld.php
+LCD4Linux on "Raqcop" (HD44780, 16x2): https://web.archive.org/web/20090325104320/http://www.ipcop-forum.de/galerie/davesworld.php
 
-![](images///www.ipcop-forum.de/galerie/gfx/davesworld_1.jpg)
+![](images/davesworld_1.jpg)
 
-LCD4Linux on "Lex Neo Mod" (CF635, 20x4): http://www.ipcop-forum.de/galerie/m0ng0.php
+LCD4Linux on "Lex Neo Mod" (CF635, 20x4): https://web.archive.org/web/20071230185328/http://www.ipcop-forum.de/galerie/m0ng0.php
 
-![](images///www.ipcop-forum.de/galerie/gfx/m0ng0_9.jpg)
+![](images/m0ng0_9.jpg)
 
-LCD4Linux on "Bastardo" (HD44780, 20x4): http://www.ipcop-forum.de/galerie/nr8.php
+LCD4Linux on "Bastardo" (HD44780, 20x4): https://web.archive.org/web/20080201090725/http://www.ipcop-forum.de/galerie/nr8.php
 
-![](images///www.ipcop-forum.de/galerie/gfx/nr8_1.jpg)
+![](images/nr8_1.jpg)
 
-LCD4Linux on "COPtiplex"  (HD44780, 20x4): http://www.ipcop-forum.de/galerie/metzler.php
+LCD4Linux on "COPtiplex"  (HD44780, 20x4): https://web.archive.org/web/20080605231330/http://www.ipcop-forum.de/galerie/metzler.php
 
-![](images///www.ipcop-forum.de/galerie/gfx/metzler_1.jpg)
+![](images/metzler_1.jpg)
 
-LCD4Linux on "ALIX.2D13"  (Matrix Orbital GX24064-TCI-BBI): http://www.ipcop-forum.de/galerie/pathe.rat.php
+LCD4Linux on "ALIX.2D13"  (Matrix Orbital GX24064-TCI-BBI): https://web.archive.org/web/20130117154050/http://www.ipcop-forum.de/galerie//pathe.rat.php
 
-![](images///www.ipcop-forum.de/galerie/gfx/pathe.rat_1.jpg)
+![](images/pathe.rat_1.jpg)
 
-![](images///www.ipcop-forum.de/galerie/gfx/pathe.rat_2.jpg)
+![](images/pathe.rat_2.jpg)
 
-![](images///www.ipcop-forum.de/galerie/gfx/pathe.rat_3.jpg)
+![](images/pathe.rat_3.jpg)
 
-Overview (IPCop hosts with LCD modules): http://www.ipcop-forum.de/galerie/index_kat11.php
+Overview (IPCop hosts with LCD modules): https://web.archive.org/web/20120104014156/http://www.ipcop-forum.de/galerie/index_kat11.php
 
 ![](images/调整大小 IMG_0118.JPG)
 
@@ -140,11 +140,11 @@ LCD4Linux on my Iomega HMNHD-CE with AX206 DPF
 
 LCD4Linux on my Samsung SPF-75H
 
-![](images///u-share.cn/data/attachment/forum/201509/10/005157arfljrclis2npeva.png)
+![](images/005157arfljrclis2npeva.png)
 
-![](images///u-share.cn/data/attachment/forum/201509/10/005919mh22u8nn55h88vz8.png)
+![](images/005919mh22u8nn55h88vz8.png)
 
-LCD4Linux on AX206 DPF [Synology NAS 128*128 monitor (DSM 5.2)](http://www.gebi1.com/forum.php?mod=viewthread&tid=243605&extra=page%3D1)
+LCD4Linux on AX206 DPF [Synology NAS 128*128 monitor (DSM 5.2)](https://web.archive.org/web/20230401073751/http://www.gebi1.com/forum.php?mod=viewthread&tid=243605&extra=page%3D1)
 ---
 LCD4Linux on a standard HD44780 1602, attatched to the ParPort of my "NAS" (an optiplex 360 wit hdd's atttatched out of sight):
 
