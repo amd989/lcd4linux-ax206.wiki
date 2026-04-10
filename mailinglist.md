@@ -1,23 +1,21 @@
-# Mailing lists
+# Getting Help
 
-The LCD4Linux project uses two mailing lists. A public one for users, and a *private* one, reserved to developers.
+## AX206 Fork
 
-- **lcd4linux-users** : To subscribe just send a message with the subject 'subscribe' to [lcd4linux-users-request@lists.sourceforge.net](mailto_lcd4linux-users-request@lists.sourceforge.net).
-- **lcd4linux-devel** : If you want to stay tuned about the development of lcd4linux, just send a message with the subject 'subscribe' to [lcd4linux-devel-request@lists.sourceforge.net](mailto_lcd4linux-devel-request@lists.sourceforge.net).
+For the [lcd4linux-ax206 fork](https://github.com/amd989/lcd4linux-ax206), use GitHub:
 
-Note that most developers read lcd4linux-users too, so there's no need to post questions in both lists!
-
-''Please use the **Reply all** function to keep your answers on the list!
-
-Due to the increased amount of Spam hitting the mailing lists, we had to change them to be *member-only* - which means you have to be subscribed to the list in order to post a message to the list (and you have to send the email from the account that you used to subscribe to the list). Postings from email addresses not subscribed will be held until one of the list administrators either forwards it to the list, or deletes the message (which might take a while, sometimes even days).
+- **[Discussions](https://github.com/amd989/lcd4linux-ax206/discussions)** — questions, ideas, show and tell, general conversation
+- **[Issues](https://github.com/amd989/lcd4linux-ax206/issues)** — bug reports and feature requests
 
 ---
 
-# List archive
+## Upstream LCD4Linux (historical)
 
-An archive of both mailinglists is available at http://sourceforge.net/mail?group_id=1310
+The original LCD4Linux project used SourceForge mailing lists. These are no longer active and are kept here for historical reference only.
 
-- **lcd4linux-devel archive**  : http://sourceforge.net/mailarchive/forum.php?forum_name=lcd4linux-devel
-- **lcd4linux-users archive**  : http://sourceforge.net/mailarchive/forum.php?forum_name=lcd4linux-users
+- **lcd4linux-users** — `lcd4linux-users-request@lists.sourceforge.net` *(defunct)*
+- **lcd4linux-devel** — `lcd4linux-devel-request@lists.sourceforge.net` *(defunct)*
 
----
+Archives (may be incomplete or unavailable):
+- http://sourceforge.net/mailarchive/forum.php?forum_name=lcd4linux-devel
+- http://sourceforge.net/mailarchive/forum.php?forum_name=lcd4linux-users
