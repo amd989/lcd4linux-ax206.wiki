@@ -156,7 +156,7 @@ def convert_dokuwiki_to_markdown(text: str, page_name: str = "") -> str:
         if re.match(r'https?://|ftp://', target):
             return f'[{label}]({target})'
 
-        # Internal wiki links -> .md links
+        # Internal wiki links (no .md extension for GitHub wiki compatibility)
         # Replace : and / with appropriate path
         internal = target.replace(':', '/').lstrip('/')
         # Simple slug reference

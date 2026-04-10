@@ -8,6 +8,13 @@
 - **[GPO Widget](widget_gpo)** (General Purpose *Inputs* and Outputs)
 - **[Keypad Widget](widget_keypad)**
 
+**AX206 fork additions** *(graphics displays only)*
+
+- **[TrueType Widget](widget_truetype)** — text rendered with TrueType fonts
+- **[Gauge Widget](widget_gauge)** — circular arc / ring gauge
+- **[GraphicBar Widget](widget_graphicbar)** — pixel-based bar graph with color thresholds
+- **[Sparkline Widget](widget_sparkline)** — line graph history / trend chart
+
 ---
 
 LCD4Linux 0.10 uses a completely new layout engine, replacing the old token-based engine. The whole Layout consists of several *Widgets*, which are placed in the *Layout* section.

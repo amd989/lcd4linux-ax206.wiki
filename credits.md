@@ -2,6 +2,14 @@
 
 ---
 
+## AX206 Fork
+
+- [ukoda](https://github.com/ukoda): libusb 1.0 migration, build system fixes for Rocky/RHEL/Mint/Raspberry Pi, pixel brightness setting and `LCD::brightness` plugin, driver mirroring, GraphicBar widget, TrueType `background` field, `precision()` function, MySQL/MariaDB reconnect fix
+
+- [Alejandro Mora](https://github.com/amd989): fork maintainer — Gauge widget, Sparkline widget, FreeBSD port, pre-built packages (APT/DNF/FreeBSD pkg), CI/CD pipeline, theme collection (ported from Turing Smart Screen), Theme Editor
+
+---
+
 ## Development Team
 
 - [Michael Reinelt](http://home.pages.at/reinelt): Project leader

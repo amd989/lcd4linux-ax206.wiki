@@ -26,6 +26,12 @@ LCD4Linux is a small program that grabs information from the kernel and some sub
 
 - **[OLD Documentation](documentation_09)** for LCD4Linux-0.9.*
 
+- **[AX206 Fork](ax206_features)** — AX206 USB display fork additions
+  - **[TrueType Widget](widget_truetype)** — TrueType font text rendering
+  - **[Gauge Widget](widget_gauge)** — circular arc ring gauges
+  - **[GraphicBar Widget](widget_graphicbar)** — pixel-based bar graphs with color thresholds
+  - **[Sparkline Widget](widget_sparkline)** — line graph history / trend charts
+
 - **[Download Packages & Source Code](download)** LCD4Linux
 - **[Unofficial GitHub Mirror of the Repository](https://github.com/jmccrohan/lcd4linux)**
 - **[Mailing lists](mailingList)**: where to get help
