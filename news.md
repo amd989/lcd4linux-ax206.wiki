@@ -2,6 +2,131 @@
 
 ---
 
+## 2026-04-09 Theme Editor released
+
+A visual theme editor is now included in the repository (`ThemeEditor/`). Built with Avalonia UI and .NET 10, it lets you open any lcd4linux `.conf` file, drag widgets to reposition them, and edit properties through a panel — no raw text editing required. Supports color picker, undo/redo, zoom (50–300%), and detects display orientation automatically.
+
+---
+
+## 2026-04-07 FreeBSD support
+
+Full FreeBSD support landed, including a FreeBSD `pkg` repository for one-command installs (`pkg install lcd4linux-ax206`). The netdev plugin was ported to FreeBSD, pre-built packages are published for FreeBSD amd64 via CI, and an rc.d service script is included in the package.
+
+---
+
+## 2026-04-06 Sparkline `sample` property; new themes
+
+The [Sparkline widget](widget_sparkline) gained a `sample` property to control how many update ticks pass between data points — useful for slowing the graph scroll rate independently of the update interval.
+
+Additional themes added: LandscapeMagicBlue, LandscapeModernDevice35, LandscapeEarth, cyberpunk-net, SimpleCyberpunkGauge.
+
+---
+
+## 2026-03-07 Gauge widget; more themes
+
+A new [Gauge widget](widget_gauge) was added — circular arc / ring gauges configurable for start angle, sweep, ring thickness, fill direction, color thresholds, and reverse fill. Useful for CPU, RAM, and disk usage rings.
+
+---
+
+## 2026-03-06 Sparkline widget
+
+A new [Sparkline widget](widget_sparkline) was added — a line graph that records historical values in a ring buffer and renders a connected trend line. Supports auto-scaling, fixed Y-axis range, and color thresholds.
+
+---
+
+## 2026-03-05 CI/CD pipeline and APT/DNF repositories
+
+Automated CI/CD pipelines were added (GitHub Actions), publishing pre-built packages to APT and DNF repositories on every release. Packages are built for amd64, arm64, and armhf (Debian) and x86_64/aarch64 (RPM). A systemd service unit is included in all packages.
+
+The first ready-to-use theme was added: SimpleWhite.
+
+---
+
+## 2026-03-03 Theme collection
+
+A collection of 35+ pre-built themes was added to the `themes/` directory, ported from the [Turing Smart Screen](https://github.com/mathoudebine/turing-smart-screen-python) ecosystem. Covers system monitors, NAS dashboards, landscape and portrait orientations, and cyberpunk/terminal styles.
+
+---
+
+## 2022-10-15 Pixel brightness control
+
+A `brightness` setting (0–100) was added to the DPF display driver, scaling pixel values as a percentage. This makes it practical to dim the display smoothly without the flicker or blanking caused by the non-linear `backlight` setting at low values. A `LCD::brightness` plugin allows runtime adjustment from a Timer widget.
+
+---
+
+## 2022-09-10 `precision()` function
+
+A `precision()` function was added to the evaluator math library, formatting floating-point numbers with a fixed number of decimal places for column-aligned display.
+
+---
+
+## 2022-08-18 Raspberry Pi support
+
+Build and install instructions were documented and tested for native Raspberry Pi builds. The DPF driver works on RPi with standard apt dependencies.
+
+---
+
+## 2022-08-06 GraphicBar widget
+
+A new [GraphicBar widget](widget_graphicbar) was added for graphics displays — a pixel-based bar graph with directional fill (N/E/S/W), negative minimum support, color thresholds, and hollow style. Replaces the text-mode Bar widget for graphics display use.
+
+---
+
+## 2022-07-17 Driver mirroring
+
+A display mirroring feature was added, allowing a second driver (VNC or X11) to show a live copy of the primary display. Intended for rack servers with a local AX206 display that also need remote viewing.
+
+---
+
+## 2022-07-13 TrueType widget: `background` field
+
+The TrueType widget (originally by Eric Loxat) was extended with a `background` field, allowing a solid background color instead of transparency. Build and configuration were also fixed for Rocky/RHEL and Mint/Ubuntu.
+
+---
+
+## 2022-07-11 AX206 fork started — libusb 1.0, Rocky/Mint build fixes
+
+The [lcd4linux-ax206 fork](https://github.com/ukoda/lcd4linux-ax206) was started by ukoda to address build failures on modern Linux systems. Key fixes:
+
+- DPF driver migrated from libusb 0.1 to libusb 1.0 (required on Rocky 8+ and current Ubuntu)
+- Build system updated for autotools 1.16
+- Confirmed working on Rocky 8, Linux Mint, and Raspberry Pi with DPF, X11, and VNC drivers
+- MySQL/MariaDB plugin fixed to reconnect after server restart
+
+---
+
+## 2019 plugin_math `round()` function; vusolo4k brightness
+
+*(MaxWiesel's [lcd4linux-max](https://github.com/MaxWiesel/lcd4linux-max))*
+
+A `round()` function was added to the math plugin. Brightness calculation support was added for the VU+ Solo 4K display driver.
+
+---
+
+## 2018 Multi-format image support; more layers; longer display names
+
+*(MaxWiesel's [lcd4linux-max](https://github.com/MaxWiesel/lcd4linux-max))*
+
+The Image widget was extended to accept PNG, JPG, GIF, and BMP files in addition to the previously supported formats (contributed by BPanther). The number of available layers was increased from 3 to 5. Support for longer display names in configuration was fixed, and the display driver now exposes `bpp`, `xres`, and `yres` at runtime.
+
+---
+
+## 2017 Longer config lines and file readline buffer
+
+*(MaxWiesel's [lcd4linux-max](https://github.com/MaxWiesel/lcd4linux-max))*
+
+The configuration file parser was extended to handle lines up to 512 characters (previously much shorter). The `file::readline()` plugin function was also extended to handle up to 265 characters per line — useful for reading longer values from `/sys` or similar sources.
+
+---
+
+## 2016 TrueType RGBA; image centering; moved to GitHub
+
+*(MaxWiesel's [lcd4linux-max](https://github.com/MaxWiesel/lcd4linux-max))*
+
+The TrueType widget gained full RGBA alpha channel support for font colors. Image centering was reworked for more accurate positioning. The repository was migrated from CVS/SVN to GitHub, and the version string was cleaned up to remove the SVN suffix.
+
+---
+
 ## 2009-01-11 LCD4Linux-0.11.0 soon to be released
 
 Due to being very busy with building a house for my family, there's been few progress with lcd4linux in the last year. The last release was 0.10.0-RC2, a release candidate, but as its more than a year old, and ther were a lot of enhancements in the meantime, I decided to skip 0.10.0 completely and release 0.11.0
