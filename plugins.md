@@ -26,6 +26,7 @@ If a plugin provides only one function, the function is named like the plugin it
 - **[:proc:meminfo plugin](plugin_meminfo)**
 - **[MPd plugin](plugin_mpd)**
 - **[MPRIS plugin](plugin_mpris_dbus)**
+- **[MQTT plugin](plugin_mqtt)**
 - **[MySQL plugin](plugin_mysql)**
 - **[:proc:net:dev plugin](plugin_netdev)**
 - **[netinfo plugin](plugin_netinfo)**

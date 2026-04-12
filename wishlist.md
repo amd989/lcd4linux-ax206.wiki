@@ -213,7 +213,7 @@ Thanks for this wonderful tool. I am using dockstar, too. lcd4linux works like a
 
 ## AppoTech AX206
 
-What about a integrated driver for DPF/AppoTech AX206?
+~~What about a integrated driver for DPF/AppoTech AX206?~~ Complete!  [Release v0.11.0](https://github.com/amd989/lcd4linux-ax206/releases/tag/v0.11.0)
 
 ## MTK
 
@@ -222,4 +222,4 @@ Only the meassage on the Display " HbbTV" Would be sufficient.
 
 ## MQTT / Mosquitto Support
 
-I would like to see the possibility to subscribe to mqtt topics from a MQTT broker (server), within lcd4linux. (Smart Home)
+~~I would like to see the possibility to subscribe to mqtt topics from a MQTT broker (server), within lcd4linux. (Smart Home)~~  Complete! [Release v0.15.0](https://github.com/amd989/lcd4linux-ax206/releases/tag/v0.15.0) 
