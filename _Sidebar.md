@@ -41,6 +41,7 @@
 **AX206 Fork**
 
 - [Fork Features](ax206_features)
+- [Theme Management](theme_management)
 - [TrueType Widget](widget_truetype)
 - [Gauge Widget](widget_gauge)
 - [GraphicBar Widget](widget_graphicbar)

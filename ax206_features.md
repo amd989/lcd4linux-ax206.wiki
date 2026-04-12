@@ -99,6 +99,24 @@ The AX206 fork adds four new widget types for graphics displays:
 
 ---
 
+## Theme Management
+
+The `lcd4linux-ax206-themes` package ships 39 pre-built themes and a CLI tool for switching between them without manually editing config files.
+
+```bash
+sudo apt install lcd4linux-ax206-themes
+
+lcd4linux-theme list                    # list all available themes
+sudo lcd4linux-theme apply SimpleBlue   # apply a theme (backs up current config)
+lcd4linux-theme current                 # show the active theme
+```
+
+Themes are installed to `/usr/share/lcd4linux/themes/` and fonts to `/usr/share/lcd4linux/fonts/`. The systemd service sets `WorkingDirectory=/usr/share/lcd4linux` so relative paths in theme configs resolve without any manual path editing.
+
+See **[Theme Management](theme_management)** for full documentation.
+
+---
+
 ## Theme Editor
 
 A visual theme editor is included in the `ThemeEditor/` directory of the repository. It is a cross-platform desktop application (Avalonia UI, .NET 10) that lets you open, preview, and edit lcd4linux theme config files without editing raw text.
