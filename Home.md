@@ -1,6 +1,6 @@
 # ![](images/logo82.png)
 
-Welcome to the LCD4Linux project wiki.<br>
+Welcome to the LCD4Linux(AX206) project wiki.<br>
 LCD4Linux is a small program that grabs information from the kernel and some subsystems and displays it on an external *liquid crystal display*.
 
 ---
